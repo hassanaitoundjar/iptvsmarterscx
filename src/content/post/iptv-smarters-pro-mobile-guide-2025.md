@@ -10,7 +10,7 @@ tags:
   - mobile-streaming
   - app-tutorial
 metadata:
-  canonical: https://iptvsmartproviders.com/mobile-guide-2025
+  canonical: https://iptvsmarters.cx/mobile-guide-2025
   description: "Ultimate guide to using IPTV Smarters Pro on Android and iOS devices. Step-by-step setup instructions and optimization tips for mobile streaming."
   keywords: "IPTV Smarters Pro Android, IPTV mobile app, IPTV on iOS, mobile streaming setup, IPTV app guide 2025"
   author: "IPTV Experts Team"
@@ -117,7 +117,7 @@ Start enjoying premium IPTV streaming on your mobile device today!
 
 #### Get Started Now
 
-[Download IPTV Smarters Pro](https://iptvsmartproviders.com/mobile)
+[Download IPTV Smarters Pro](https://iptvsmarters.cx/mobile)
 
 Tags:
 

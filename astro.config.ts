@@ -82,7 +82,7 @@ export default defineConfig({
       }
     },
     remotePatterns: [
-      { protocol: 'https', hostname: '**.iptvsmartproviders.com' }
+      { protocol: 'https', hostname: '**.iptvsmarters.cx' }
     ]
   },
 

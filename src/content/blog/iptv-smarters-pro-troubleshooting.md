@@ -284,4 +284,4 @@ To minimize future issues with IPTV Smarters Pro:
 
 ---
 
-Still having issues with IPTV Smarters Pro? Our [24/7 customer support team](https://iptvsmartproviders.com/contact) is ready to assist you with any technical problems you may encounter.
+Still having issues with IPTV Smarters Pro? Our [24/7 customer support team](https://iptvsmarters.cx/contact) is ready to assist you with any technical problems you may encounter.

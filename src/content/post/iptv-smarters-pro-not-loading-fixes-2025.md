@@ -9,7 +9,7 @@ tags:
   - loading-issues
   - troubleshooting
 metadata:
-  canonical: https://iptvsmartproviders.com/loading-fixes-2025
+  canonical: https://iptvsmarters.cx/loading-fixes-2025
   description: "Complete guide to fixing IPTV Smarters Pro loading problems. Expert solutions for app crashes, startup issues, and loading errors."
   keywords: "IPTV Smarters Pro not loading, fix IPTV errors, IPTV app problems, loading issues 2025"
   author: "IPTV Experts Team"
@@ -113,7 +113,7 @@ Get your IPTV Smarters Pro working again with these proven solutions!
 
 #### Need Technical Support?
 
-[Contact Support Team](https://iptvsmartproviders.com/support)
+[Contact Support Team](https://iptvsmarters.cx/support)
 
 Tags:
 

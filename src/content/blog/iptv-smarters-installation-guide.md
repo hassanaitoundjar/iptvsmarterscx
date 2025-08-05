@@ -44,7 +44,7 @@ Android offers the most straightforward installation process for IPTV Smarters P
 For devices without Google Play access:
 
 1. Enable **"Install from Unknown Sources"** in your device settings
-2. Visit [iptvsmartproviders.com/download](https://iptvsmartproviders.com/download)
+2. Visit [iptvsmarters.cx/download](https://iptvsmarters.cx/download)
 3. Download the APK file
 4. Open the downloaded file to install
 5. Launch the app and enter your credentials
@@ -73,7 +73,7 @@ If the app isn't available in the Amazon store:
 
 1. Install the **Downloader** app from the Amazon App Store
 2. Enable **Apps from Unknown Sources** in Settings
-3. Open Downloader and enter the URL: `iptvsmartproviders.com/fire`
+3. Open Downloader and enter the URL: `iptvsmarters.cx/fire`
 4. Follow the prompts to install
 
 ## Smart TV Installation
@@ -137,8 +137,8 @@ To ensure the security of your IPTV Smarters Pro installation:
 
 IPTV Smarters Pro provides an excellent streaming experience across all major platforms. By following this installation guide, you'll be enjoying your favorite content in no time.
 
-For subscription plans and more information, visit our [pricing page](https://iptvsmartproviders.com/pricing).
+For subscription plans and more information, visit our [pricing page](https://iptvsmarters.cx/pricing).
 
 ---
 
-_Looking for more help? Check out our [contact page](https://iptvsmartproviders.com/contact) for 24/7 support._
+_Looking for more help? Check out our [contact page](https://iptvsmarters.cx/contact) for 24/7 support._

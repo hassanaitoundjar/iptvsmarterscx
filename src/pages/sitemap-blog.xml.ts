@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 
-const SITE_URL = 'https://iptvsmartproviders.com';
+const SITE_URL = 'https://iptvsmarters.cx';
 
 function formatDate(date: Date): string {
   return date.toISOString().split('T')[0];
@@ -24,13 +24,13 @@ export async function GET() {
     // Get content from both blog and post collections
     const blogPosts = await getCollection('blog');
     const postPosts = await getCollection('post');
-    
+
     // Combine all posts
     const allPosts = [...blogPosts, ...postPosts];
-    
+
     // Current date for the sitemap
     const currentDate = getCurrentDate();
-    
+
     const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -45,13 +45,13 @@ export async function GET() {
     <priority>0.8</priority>
   </url>
   ${allPosts
-    .map(
-      (post) => {
-        // Determine the collection type and construct the URL accordingly
-        const collectionType = post.collection === 'blog' ? 'blog' : 'blog';
-        const lastmod = getLastModDate(new Date(post.data.publishDate), post.data.updatedDate);
-        
-        return `
+        .map(
+          (post) => {
+            // Determine the collection type and construct the URL accordingly
+            const collectionType = post.collection === 'blog' ? 'blog' : 'blog';
+            const lastmod = getLastModDate(new Date(post.data.publishDate), post.data.updatedDate);
+
+            return `
     <url>
       <loc>${new URL(`${collectionType}/${post.slug}`, SITE_URL).toString()}</loc>
       <lastmod>${lastmod}</lastmod>
@@ -63,9 +63,9 @@ export async function GET() {
         <image:title>${post.data.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</image:title>
       </image:image>` : ''}
     </url>`;
-      }
-    )
-    .join('\n')}
+          }
+        )
+        .join('\n')}
 </urlset>`.trim();
 
     return new Response(sitemap, {

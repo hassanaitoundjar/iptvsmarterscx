@@ -10,7 +10,7 @@ tags:
   - download-guide
   - multi-device
 metadata:
-  canonical: https://iptvsmartproviders.com/download-install-guide-2025
+  canonical: https://iptvsmarters.cx/download-install-guide-2025
   description: "Learn how to download and install IPTV Smarters Pro on any device. Step-by-step guide for all platforms including Android, iOS, FireStick, and Smart TVs."
   keywords: "IPTV Smarters Pro download, install IPTV Smarters Pro, IPTV app setup, IPTV installation 2025, multi-device setup"
   author: "IPTV Experts Team"
@@ -103,7 +103,7 @@ Get ready to enjoy premium streaming with IPTV Smarters Pro on your favorite dev
 
 #### Start Streaming Today
 
-[Get IPTV Smarters Pro](https://iptvsmartproviders.com/download)
+[Get IPTV Smarters Pro](https://iptvsmarters.cx/download)
 
 Tags:
 

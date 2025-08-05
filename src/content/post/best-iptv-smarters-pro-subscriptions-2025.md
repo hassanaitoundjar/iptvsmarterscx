@@ -9,7 +9,7 @@ tags:
   - streaming-plans
   - premium-features
 metadata:
-  canonical: https://iptvsmartproviders.com/subscription-guide-2025
+  canonical: https://iptvsmarters.cx/subscription-guide-2025
   description: "Comprehensive guide to choosing the best IPTV subscription for IPTV Smarters Pro. Compare features, prices, and service quality."
   keywords: "best IPTV subscription, IPTV Smarters Pro plan, IPTV deals 2025, streaming subscriptions"
   author: "IPTV Experts Team"
@@ -108,7 +108,7 @@ Get the perfect subscription for your streaming needs!
 
 #### Start Streaming Now
 
-[View Premium Plans](https://iptvsmartproviders.com/plans)
+[View Premium Plans](https://iptvsmarters.cx/plans)
 
 Tags:
 

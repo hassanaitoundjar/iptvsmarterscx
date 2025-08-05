@@ -10,7 +10,7 @@ tags:
   - desktop-streaming
   - pc-guide
 metadata:
-  canonical: https://iptvsmartproviders.com/desktop-guide-2025
+  canonical: https://iptvsmarters.cx/desktop-guide-2025
   description: "Complete guide for setting up IPTV Smarters Pro on Windows and Mac computers. Includes installation, configuration, and performance optimization tips."
   keywords: "IPTV Smarters Pro Windows, IPTV Mac setup, IPTV desktop app, PC streaming guide, Mac IPTV installation"
   author: "IPTV Experts Team"
@@ -119,7 +119,7 @@ Experience premium IPTV streaming on your desktop today!
 
 #### Get Started Now
 
-[Download IPTV Smarters Pro](https://iptvsmartproviders.com/desktop)
+[Download IPTV Smarters Pro](https://iptvsmarters.cx/desktop)
 
 Tags:
 

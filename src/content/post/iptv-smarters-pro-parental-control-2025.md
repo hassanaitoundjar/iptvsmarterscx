@@ -9,7 +9,7 @@ tags:
   - family-safety
   - content-filtering
 metadata:
-  canonical: https://iptvsmartproviders.com/parental-guide-2025
+  canonical: https://iptvsmarters.cx/parental-guide-2025
   description: "Comprehensive guide to IPTV Smarters Pro parental controls. Learn about content filtering, access restrictions, and family-safe viewing."
   keywords: "IPTV Smarters Pro parental controls, family safety, content filtering, child protection 2025"
   author: "IPTV Experts Team"
@@ -128,7 +128,7 @@ Create a safe viewing environment for your family!
 
 #### Get Family Protection
 
-[Enable Safety Features](https://iptvsmartproviders.com/family)
+[Enable Safety Features](https://iptvsmarters.cx/family)
 
 Tags:
 

@@ -9,7 +9,7 @@ tags:
   - streaming-problems
   - performance
 metadata:
-  canonical: https://iptvsmartproviders.com/buffering-fixes-2025
+  canonical: https://iptvsmarters.cx/buffering-fixes-2025
   description: "Expert solutions for IPTV Smarters Pro buffering issues. Step-by-step fixes for common streaming problems and performance optimization."
   keywords: "IPTV Smarters Pro buffering, fix IPTV buffering, IPTV streaming issues, buffering solutions 2025"
   author: "IPTV Experts Team"
@@ -116,7 +116,7 @@ Get smooth, buffer-free streaming with these expert solutions!
 
 #### Need More Help?
 
-[Contact Support](https://iptvsmartproviders.com/support)
+[Contact Support](https://iptvsmarters.cx/support)
 
 Tags:
 

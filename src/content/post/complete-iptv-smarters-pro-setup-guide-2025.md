@@ -10,7 +10,7 @@ tags:
   - streaming-setup
   - iptv-tutorial
 metadata:
-  canonical: https://iptvsmartproviders.com/complete-setup-guide-2025
+  canonical: https://iptvsmarters.cx/complete-setup-guide-2025
   description: "Complete step-by-step guide for setting up IPTV Smarters Pro in 2025. Everything you need to know about installation, configuration, and optimization."
   keywords: "IPTV Smarters Pro setup, IPTV installation guide, IPTV Smarters Pro tutorial, streaming setup 2025, IPTV configuration"
   author: "IPTV Experts Team"
@@ -21,7 +21,7 @@ metadata:
 
 #### Start Watching Now
 
-[Get Premium Access](https://iptvsmartproviders.com/pricing)
+[Get Premium Access](https://iptvsmarters.cx/pricing)
 
 ## Why Choose IPTV Smarters Pro?
 
@@ -117,7 +117,7 @@ Ready to experience the best in IPTV streaming? Follow our comprehensive guide a
 
 #### Get Premium Access
 
-[Start Your IPTV Journey Now](https://iptvsmartproviders.com/pricing)
+[Start Your IPTV Journey Now](https://iptvsmarters.cx/pricing)
 
 Tags:
 

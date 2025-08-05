@@ -9,7 +9,7 @@ tags:
   - channel-management
   - streaming-guide
 metadata:
-  canonical: https://iptvsmartproviders.com/playlist-guide-2025
+  canonical: https://iptvsmarters.cx/playlist-guide-2025
   description: "Complete guide to adding and managing IPTV playlists in IPTV Smarters Pro. Learn about M3U files, EPG setup, and channel organization."
   keywords: "add IPTV playlist, IPTV Smarters Pro playlist setup, IPTV channels, playlist management 2025"
   author: "IPTV Experts Team"
@@ -102,7 +102,7 @@ Master playlist management for the perfect streaming setup!
 
 #### Need a Subscription?
 
-[Get Premium Access](https://iptvsmartproviders.com/premium)
+[Get Premium Access](https://iptvsmarters.cx/premium)
 
 Tags:
 

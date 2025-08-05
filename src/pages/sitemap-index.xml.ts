@@ -12,7 +12,7 @@ export async function GET() {
         .map(
           (sitemap) => `
         <sitemap>
-          <loc>https://iptvsmartproviders.com/${sitemap}</loc>
+          <loc>https://iptvsmarters.cx/${sitemap}</loc>
           <lastmod>${new Date().toISOString()}</lastmod>
         </sitemap>`
         )

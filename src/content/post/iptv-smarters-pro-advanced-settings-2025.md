@@ -9,7 +9,7 @@ tags:
   - expert-tips
   - configuration
 metadata:
-  canonical: https://iptvsmartproviders.com/advanced-settings-2025
+  canonical: https://iptvsmarters.cx/advanced-settings-2025
   description: "Complete guide to IPTV Smarters Pro advanced settings. Learn expert configuration tips for optimal streaming performance."
   keywords: "IPTV Smarters Pro settings, advanced IPTV setup, streaming configuration, expert IPTV tips 2025"
   author: "IPTV Experts Team"
@@ -128,7 +128,7 @@ Maximize your streaming experience with expert configuration!
 
 #### Get Expert Support
 
-[Premium Support](https://iptvsmartproviders.com/expert)
+[Premium Support](https://iptvsmarters.cx/expert)
 
 Tags:
 

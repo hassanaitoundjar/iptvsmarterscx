@@ -9,7 +9,7 @@ tags:
   - speed-optimization
   - streaming-tips
 metadata:
-  canonical: https://iptvsmartproviders.com/speed-optimization-2025
+  canonical: https://iptvsmarters.cx/speed-optimization-2025
   description: "Complete guide to improving IPTV Smarters Pro speed and performance. Expert tips for faster streaming and reduced buffering."
   keywords: "improve IPTV speed, IPTV Smarters Pro performance, reduce buffering, streaming optimization 2025"
   author: "IPTV Experts Team"
@@ -109,7 +109,7 @@ Experience lightning-fast streaming with these optimization tips!
 
 #### Upgrade Your Experience
 
-[Get Premium Support](https://iptvsmartproviders.com/pricing)
+[Get Premium Support](https://iptvsmarters.cx/pricing)
 
 Tags:
 

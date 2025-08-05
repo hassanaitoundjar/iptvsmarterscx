@@ -13,7 +13,7 @@ tags:
   - iptv pricing
   - iptv performance
 metadata:
-  canonical: https://iptvsmartproviders.com/ultimate-iptv-service-comparison-guide-2025
+  canonical: https://iptvsmarters.cx/ultimate-iptv-service-comparison-guide-2025
 ---
 
 # Ultimate IPTV Service Comparison Guide 2025: Features, Pricing & Performance

@@ -37,11 +37,11 @@ User-agent: ChatGPT-User
 Disallow: /
 
 # Sitemaps
-Sitemap: https://iptvsmartproviders.com/sitemap-index.xml
-Sitemap: https://iptvsmartproviders.com/sitemap-index.xml
+Sitemap: https://iptvsmarters.cx/sitemap-index.xml
+Sitemap: https://iptvsmarters.cx/sitemap-index.xml
 
 # Crawl-delay
 Crawl-delay: 5
 
 # Host
-Host: https://iptvsmartproviders.com/
+Host: https://iptvsmarters.cx/

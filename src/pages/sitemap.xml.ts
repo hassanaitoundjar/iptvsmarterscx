@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 
-const SITE_URL = 'https://iptvsmartproviders.com';
+const SITE_URL = 'https://iptvsmarters.cx';
 
 interface SitemapItem {
   url: string;
@@ -31,7 +31,7 @@ function formatDate(date: Date): string {
 function generateSitemapItem(item: SitemapItem): string {
   const loc = new URL(item.url.replace(/^\/+/, ''), SITE_URL).toString();
   const lastmod = item.lastmod || formatDate(new Date());
-  
+
   return `
     <url>
       <loc>${loc}</loc>

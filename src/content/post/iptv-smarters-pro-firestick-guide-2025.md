@@ -10,7 +10,7 @@ tags:
   - streaming-setup
   - installation-guide
 metadata:
-  canonical: https://iptvsmartproviders.com/firestick-guide-2025
+  canonical: https://iptvsmarters.cx/firestick-guide-2025
   description: "Complete FireStick installation and setup guide for IPTV Smarters Pro. Easy steps for download, installation, and optimization on Amazon Fire TV devices."
   keywords: "IPTV Smarters Pro FireStick, FireStick IPTV app, IPTV installation, Fire TV setup 2025, Amazon Fire TV streaming"
   author: "IPTV Experts Team"
@@ -115,7 +115,7 @@ Transform your FireStick into the ultimate streaming device with IPTV Smarters P
 
 #### Start Streaming Now
 
-[Get IPTV Smarters Pro](https://iptvsmartproviders.com/firestick)
+[Get IPTV Smarters Pro](https://iptvsmarters.cx/firestick)
 
 Tags:
 

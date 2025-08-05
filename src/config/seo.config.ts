@@ -136,7 +136,7 @@ export const generateMetaTags = (page: keyof typeof pageSeoConfig) => {
       title: config.title,
       description: config.description,
       type: 'website',
-      url: `https://iptvsmartproviders.com/${page === 'home' ? '' : page}`,
+      url: `https://iptvsmarters.cx/${page === 'home' ? '' : page}`,
     }
   };
 };

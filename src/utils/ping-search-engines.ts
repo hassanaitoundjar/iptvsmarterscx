@@ -1,5 +1,5 @@
 export async function pingSearchEngines() {
-  const sitemapUrl = 'https://iptvsmartproviders.com/sitemap-index.xml';
+  const sitemapUrl = 'https://iptvsmarters.cx/sitemap-index.xml';
   const searchEngines = [
     `http://www.google.com/ping?sitemap=${sitemapUrl}`,
     `http://www.bing.com/ping?sitemap=${sitemapUrl}`,

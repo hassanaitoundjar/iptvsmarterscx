@@ -10,7 +10,7 @@ tags:
   - streaming-setup
   - samsung-tv
 metadata:
-  canonical: https://iptvsmartproviders.com/smart-tv-guide-2025
+  canonical: https://iptvsmarters.cx/smart-tv-guide-2025
   description: "Step-by-step guide for installing and using IPTV Smarters Pro on Smart TVs. Covers Samsung, LG, and Android TV setup with optimization tips."
   keywords: "IPTV Smarters Pro Smart TV, IPTV on Smart TV, IPTV Smarters guide, Samsung TV setup, LG TV installation"
   author: "IPTV Experts Team"
@@ -124,7 +124,7 @@ Transform your Smart TV into the ultimate entertainment hub!
 
 #### Start Streaming Now
 
-[Get IPTV Smarters Pro](https://iptvsmartproviders.com/smart-tv)
+[Get IPTV Smarters Pro](https://iptvsmarters.cx/smart-tv)
 
 Tags:
 

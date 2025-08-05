@@ -9,7 +9,7 @@ tags:
   - screen-setup
   - viewing-options
 metadata:
-  canonical: https://iptvsmartproviders.com/multiscreen-guide-2025
+  canonical: https://iptvsmarters.cx/multiscreen-guide-2025
   description: "Complete guide to IPTV Smarters Pro multi-screen setup. Learn about split-screen viewing, device sync, and advanced display options."
   keywords: "IPTV Smarters Pro multi-screen, split screen setup, multiple displays, screen sync 2025"
   author: "IPTV Experts Team"
@@ -128,7 +128,7 @@ Experience ultimate multi-screen viewing today!
 
 #### Try Multi-Screen
 
-[Get Premium Access](https://iptvsmartproviders.com/premium)
+[Get Premium Access](https://iptvsmarters.cx/premium)
 
 Tags:
 

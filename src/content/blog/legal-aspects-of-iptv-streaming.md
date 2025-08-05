@@ -198,7 +198,7 @@ The key to responsible IPTV usage is due diligence—researching providers, unde
 <div class="bg-blue-100 p-6 rounded-lg my-8">
   <h3 class="text-xl font-bold text-blue-800">Experience legal, high-quality IPTV</h3>
   <p class="mb-4">IPTV Smarters Pro provides premium content through legitimate channels. Try our service risk-free for 24 hours.</p>
-  <a href="https://iptvsmartproviders.com/pricing" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition duration-300">View Subscription Plans</a>
+  <a href="https://iptvsmarters.cx/pricing" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition duration-300">View Subscription Plans</a>
 </div>
 
 ## Related Articles
@@ -214,25 +214,25 @@ The key to responsible IPTV usage is due diligence—researching providers, unde
   "@type": "Article",
   "headline": "Legal Aspects of IPTV Streaming: What You Need to Know in 2025",
   "description": "Understand the legal landscape of IPTV streaming in 2025. Learn about legal IPTV services, content licensing, user responsibilities, and how to ensure your streaming activities remain compliant with current laws.",
-  "image": "https://iptvsmartproviders.com/assets/images/blog/banner.webp",
+  "image": "https://iptvsmarters.cx/assets/images/blog/banner.webp",
   "datePublished": "2025-05-30",
   "dateModified": "2025-05-30",
   "author": {
     "@type": "Organization",
     "name": "IPTV Smarters Pro",
-    "url": "https://iptvsmartproviders.com"
+    "url": "https://iptvsmarters.cx"
   },
   "publisher": {
     "@type": "Organization",
     "name": "IPTV Smarters Pro",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://iptvsmartproviders.com/logo.png"
+      "url": "https://iptvsmarters.cx/logo.png"
     }
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://iptvsmartproviders.com/blog/legal-aspects-of-iptv-streaming"
+    "@id": "https://iptvsmarters.cx/blog/legal-aspects-of-iptv-streaming"
   }
 }
 </script>

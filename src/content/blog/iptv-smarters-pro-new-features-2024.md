@@ -167,9 +167,9 @@ Existing users can update to the latest version of IPTV Smarters Pro through:
 
 1. Google Play Store / Apple App Store (automatic updates)
 2. In-app update prompts
-3. Direct download from [our download page](https://iptvsmartproviders.com/download)
+3. Direct download from [our download page](https://iptvsmarters.cx/download)
 
-For new users, now is the perfect time to experience IPTV Smarters Pro with all these cutting-edge features. [Check our subscription plans](https://iptvsmartproviders.com/pricing) to find the package that's right for you.
+For new users, now is the perfect time to experience IPTV Smarters Pro with all these cutting-edge features. [Check our subscription plans](https://iptvsmarters.cx/pricing) to find the package that's right for you.
 
 Want to learn more about setting up IPTV Smarters Pro? Check out our [comprehensive installation guide](/blog/iptv-smarters-installation-guide) or learn about [troubleshooting common issues](/blog/iptv-smarters-pro-troubleshooting).
 
@@ -190,25 +190,25 @@ Stay tuned to our blog for detailed tutorials on each of these new features and 
   "@type": "Article",
   "headline": "IPTV Smarters Pro: 7 Exciting New Features Released in 2025",
   "description": "Discover the latest IPTV Smarters Pro updates including AI-powered recommendations, enhanced 4K streaming, multi-view mode, and more exciting features for 2025.",
-  "image": "https://iptvsmartproviders.com/assets/images/blog/banner.webp",
+  "image": "https://iptvsmarters.cx/assets/images/blog/banner.webp",
   "datePublished": "2025-05-30",
   "dateModified": "2025-05-30",
   "author": {
     "@type": "Organization",
     "name": "IPTV Smarters Pro",
-    "url": "https://iptvsmartproviders.com"
+    "url": "https://iptvsmarters.cx"
   },
   "publisher": {
     "@type": "Organization",
     "name": "IPTV Smarters Pro",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://iptvsmartproviders.com/logo.png"
+      "url": "https://iptvsmarters.cx/logo.png"
     }
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://iptvsmartproviders.com/blog/iptv-smarters-pro-new-features-2024"
+    "@id": "https://iptvsmarters.cx/blog/iptv-smarters-pro-new-features-2024"
   }
 }
 </script>
@@ -231,7 +231,7 @@ Stay tuned to our blog for detailed tutorials on each of these new features and 
       "name": "How do I update to the latest version of IPTV Smarters Pro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can update to the latest version of IPTV Smarters Pro through the Google Play Store or Apple App Store (automatic updates), in-app update prompts, or by direct download from our official website at iptvsmartproviders.com/download."
+        "text": "You can update to the latest version of IPTV Smarters Pro through the Google Play Store or Apple App Store (automatic updates), in-app update prompts, or by direct download from our official website at iptvsmarters.cx/download."
       }
     },
     {

@@ -258,4 +258,4 @@ With IPTV Smarters Pro, you'll never have to miss another sporting event again. 
 
 Whether you're a casual viewer or a die-hard supporter who needs to catch every game, IPTV Smarters Pro delivers the sports content you crave with exceptional quality and reliability.
 
-Ready to elevate your sports viewing experience? [Check out our specialized sports packages](https://iptvsmartproviders.com/pricing) or [contact our team](https://iptvsmartproviders.com/contact) for personalized recommendations.
+Ready to elevate your sports viewing experience? [Check out our specialized sports packages](https://iptvsmarters.cx/pricing) or [contact our team](https://iptvsmarters.cx/contact) for personalized recommendations.

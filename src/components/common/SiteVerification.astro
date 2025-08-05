@@ -1,20 +1,30 @@
 ---
-import { SITE } from 'astrowind:config';
+import { SITE } from "astrowind:config";
 
 // Add your verification IDs here
-const googleSiteVerification = "SMZClMu8s-8zwzfMQ1wok7x8ddHLyLhO4xVm_9XN8Fg";
-const bingSiteVerification = "C599E88324F1BF23B219798A653D00D7";
-
+const googleSiteVerification = "5p9ttsRLfCWGs4Bgm3V6f39a4jBFRsDvrh_tzRUmM0M";
+// const bingSiteVerification = "C599E88324F1BF23B219798A653D00D7";
 ---
 
-{SITE.googleSiteVerificationId && <meta name="google-site-verification" content={SITE.googleSiteVerificationId} />}
-{SITE.bingSiteVerificationId && <meta name="msvalidate.01" content={SITE.bingSiteVerificationId} />}
+{
+  SITE.googleSiteVerificationId && (
+    <meta
+      name="google-site-verification"
+      content={SITE.googleSiteVerificationId}
+    />
+  )
+}
+{
+  SITE.bingSiteVerificationId && (
+    <meta name="msvalidate.01" content={SITE.bingSiteVerificationId} />
+  )
+}
 
 <!-- Google Site Verification -->
 <meta name="google-site-verification" content={googleSiteVerification} />
 
 <!-- Bing Site Verification -->
-<meta name="msvalidate.01" content={bingSiteVerification} />
+<!-- <meta name="msvalidate.01" content={bingSiteVerification} /> -->
 
 <!-- Yandex Site Verification (Optional) -->
 <meta name="yandex-verification" content="YOUR_YANDEX_VERIFICATION_ID" />

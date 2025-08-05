@@ -9,7 +9,7 @@ tags:
   - live-sports
   - sports-channels
 metadata:
-  canonical: https://iptvsmartproviders.com/sports-guide-2025
+  canonical: https://iptvsmarters.cx/sports-guide-2025
   description: "Complete guide to watching sports on IPTV Smarters Pro. Learn about sports channels, live events, and special features for sports fans."
   keywords: "IPTV Smarters Pro sports channels, IPTV for live sports, best IPTV app, sports streaming 2025"
   author: "IPTV Experts Team"
@@ -111,7 +111,7 @@ Experience the ultimate in sports streaming today!
 
 #### Watch Sports Now
 
-[Get Premium Access](https://iptvsmartproviders.com/pricing)
+[Get Premium Access](https://iptvsmarters.cx/pricing)
 
 Tags:
 

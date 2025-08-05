@@ -13,7 +13,7 @@ tags:
   - playback errors
   - epg fixes
 metadata:
-  canonical: https://iptvsmartproviders.com/complete-iptv-troubleshooting-guide-2025
+  canonical: https://iptvsmarters.cx/complete-iptv-troubleshooting-guide-2025
 ---
 
 # Complete IPTV Troubleshooting Guide: Fix All Common Streaming Issues in 2025
@@ -22,7 +22,7 @@ IPTV streaming offers an incredible entertainment experience, but like any techn
 
 #### Start Watching Now
 
-[Get Premium Access](https://iptvsmartproviders.com/pricing)
+[Get Premium Access](https://iptvsmarters.cx/pricing)
 
 ## Table of Contents
 

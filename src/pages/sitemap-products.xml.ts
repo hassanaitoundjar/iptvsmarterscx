@@ -150,22 +150,22 @@ export async function GET() {
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   ${allProducts
-    .map(
-      (product) => `
+        .map(
+          (product) => `
   <url>
-    <loc>https://iptvsmartproviders.com${product.url}</loc>
+    <loc>https://iptvsmarters.cx${product.url}</loc>
     <lastmod>${product.lastmod}</lastmod>
     <changefreq>${product.url.includes('pricing') ? 'weekly' : 'daily'}</changefreq>
     <priority>${product.priority}</priority>
     ${product.image ? `
     <image:image>
-      <image:loc>https://iptvsmartproviders.com${product.image}</image:loc>
+      <image:loc>https://iptvsmarters.cx${product.image}</image:loc>
       <image:title>${product.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</image:title>
       <image:caption>${product.description.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</image:caption>
     </image:image>` : ''}
   </url>`
-    )
-    .join('')}
+        )
+        .join('')}
 </urlset>`.trim(),
     {
       headers: {

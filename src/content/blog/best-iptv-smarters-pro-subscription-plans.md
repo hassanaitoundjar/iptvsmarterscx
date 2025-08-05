@@ -236,4 +236,4 @@ A: Yes, we offer a 24-hour satisfaction guarantee if you're not happy with our s
 
 ---
 
-Ready to experience premium streaming with IPTV Smarters Pro? [Check our current subscription offers](https://iptvsmartproviders.com/pricing) or contact our [customer support team](https://iptvsmartproviders.com/contact) for personalized recommendations.
+Ready to experience premium streaming with IPTV Smarters Pro? [Check our current subscription offers](https://iptvsmarters.cx/pricing) or contact our [customer support team](https://iptvsmarters.cx/contact) for personalized recommendations.

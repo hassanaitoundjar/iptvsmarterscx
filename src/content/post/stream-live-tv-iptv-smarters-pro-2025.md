@@ -9,7 +9,7 @@ tags:
   - streaming-guide
   - channel-setup
 metadata:
-  canonical: https://iptvsmartproviders.com/live-tv-guide-2025
+  canonical: https://iptvsmarters.cx/live-tv-guide-2025
   description: "Complete guide to streaming live TV with IPTV Smarters Pro. Learn about channel setup, EPG configuration, and advanced streaming features."
   keywords: "IPTV Smarters Pro Live TV, IPTV streaming app, watch IPTV channels, live TV setup 2025"
   author: "IPTV Experts Team"
@@ -120,7 +120,7 @@ Experience the best in live TV streaming today!
 
 #### Start Watching Now
 
-[Get Premium Access](https://iptvsmartproviders.com/premium)
+[Get Premium Access](https://iptvsmarters.cx/premium)
 
 Tags:
 

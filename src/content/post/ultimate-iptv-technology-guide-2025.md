@@ -11,7 +11,7 @@ tags:
   - ott vs iptv
   - adaptive bitrate streaming
 metadata:
-  canonical: https://iptvsmartproviders.com/ultimate-iptv-technology-guide-2025
+  canonical: https://iptvsmarters.cx/ultimate-iptv-technology-guide-2025
 ---
 
 # The Ultimate IPTV Technology Guide 2025
@@ -22,7 +22,7 @@ metadata:
 
 #### Start Watching Now
 
-[Get Premium Access](https://iptvsmartproviders.com/pricing)
+[Get Premium Access](https://iptvsmarters.cx/pricing)
 
 ### What is IPTV?
 

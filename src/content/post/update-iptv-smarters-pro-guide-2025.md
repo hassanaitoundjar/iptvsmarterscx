@@ -9,7 +9,7 @@ tags:
   - maintenance
   - latest-version
 metadata:
-  canonical: https://iptvsmartproviders.com/update-guide-2025
+  canonical: https://iptvsmarters.cx/update-guide-2025
   description: "Step-by-step guide to updating IPTV Smarters Pro. Get the latest features and improvements while maintaining your settings and playlists."
   keywords: "IPTV Smarters Pro update, update IPTV app, latest IPTV version, app maintenance 2025"
   author: "IPTV Experts Team"
@@ -115,7 +115,7 @@ Keep your app running perfectly with regular updates!
 
 #### Get the Latest Version
 
-[Download Updates](https://iptvsmartproviders.com/download)
+[Download Updates](https://iptvsmarters.cx/download)
 
 Tags:
 

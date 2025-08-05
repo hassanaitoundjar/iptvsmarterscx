@@ -9,7 +9,7 @@ tags:
   - dvr-guide
   - content-management
 metadata:
-  canonical: https://iptvsmartproviders.com/recording-guide-2025
+  canonical: https://iptvsmarters.cx/recording-guide-2025
   description: "Comprehensive guide to IPTV Smarters Pro recording features. Learn about DVR functionality, scheduling, and content management."
   keywords: "IPTV Smarters Pro recording, DVR setup, IPTV recording guide, schedule recordings 2025"
   author: "IPTV Experts Team"
@@ -129,7 +129,7 @@ Never miss your favorite shows again!
 
 #### Start Recording
 
-[Get Premium DVR](https://iptvsmartproviders.com/dvr)
+[Get Premium DVR](https://iptvsmarters.cx/dvr)
 
 Tags:
 
