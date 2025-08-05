@@ -1,0 +1,135 @@
+---
+import { getCollection } from 'astro:content';
+import { findImage } from '~/utils/images';
+import Image from '~/components/common/Image.astro';
+
+interface Props {
+  currentSlug: string;
+  currentTags?: Array<string | { title: string }>;
+  currentCategory?: string;
+  limit?: number;
+  title?: string;
+}
+
+const {
+  currentSlug,
+  currentTags = [],
+  currentCategory = '',
+  limit = 3,
+  title = 'You May Also Like'
+} = Astro.props;
+
+// Get all blog and post content
+const allBlogPosts = await getCollection('blog');
+const allPostPosts = await getCollection('post');
+const allPosts = [...allBlogPosts, ...allPostPosts];
+
+// Filter out the current post
+const otherPosts = allPosts.filter(post => post.slug !== currentSlug);
+
+// Score posts based on tag and category matches
+const scoredPosts = otherPosts.map(post => {
+  let score = 0;
+  
+  // Score based on category match
+  if (post.data.category && post.data.category.toLowerCase() === currentCategory.toLowerCase()) {
+    score += 3;
+  }
+  
+  // Score based on tag matches
+  const postTags = post.data.tags?.map(tag => 
+    typeof tag === 'string' ? tag.toLowerCase() : tag.title?.toLowerCase() || ''
+  ) || [];
+  
+  currentTags.forEach(tag => {
+    const tagName = typeof tag === 'string' ? tag.toLowerCase() : tag.title?.toLowerCase() || '';
+    if (postTags.includes(tagName)) {
+      score += 2;
+    }
+  });
+  
+  // Add recency bonus (newer posts get higher score)
+  const postDate = new Date(post.data.publishDate);
+  const now = new Date();
+  const monthsOld = (now.getFullYear() - postDate.getFullYear()) * 12 + 
+                    now.getMonth() - postDate.getMonth();
+  
+  // Bonus for posts less than 3 months old
+  if (monthsOld < 3) {
+    score += 1;
+  }
+  
+  return { post, score };
+});
+
+// Sort by score (highest first) and take the top 'limit' posts
+const relatedPosts = scoredPosts
+  .sort((a, b) => b.score - a.score)
+  .slice(0, limit)
+  .map(item => item.post);
+
+// If we don't have enough related posts, add some recent posts
+if (relatedPosts.length < limit) {
+  const recentPosts = otherPosts
+    .sort((a, b) => new Date(b.data.publishDate).getTime() - new Date(a.data.publishDate).getTime())
+    .slice(0, limit - relatedPosts.length)
+    .filter(post => !relatedPosts.some(rp => rp.slug === post.slug));
+  
+  relatedPosts.push(...recentPosts);
+}
+---
+
+{relatedPosts.length > 0 && (
+  <div class="related-content py-8 sm:py-10 border-t border-gray-800 mt-10">
+    <h3 class="text-2xl font-bold mb-6 text-white">{title}</h3>
+    <div class="grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+      {relatedPosts.map(async (post) => {
+        const image = await findImage(post.data.image);
+        
+        return (
+          <a href={`/blog/${post.slug}`} class="group">
+            <div class="relative overflow-hidden rounded-lg shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1 hover:shadow-xl bg-gray-900 border border-gray-800">
+              <div class="relative h-48 overflow-hidden">
+                {image && (
+                  <Image
+                    src={image}
+                    class="w-full h-full object-cover transition duration-300 group-hover:scale-105"
+                    widths={[400, 768]}
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    alt={post.data.title}
+                    aspectRatio="16:9"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
+                {post.data.category && (
+                  <span class="absolute top-2 right-2 bg-red-600 text-white text-xs px-2 py-1 rounded">
+                    {post.data.category}
+                  </span>
+                )}
+              </div>
+              <div class="p-4">
+                <h4 class="text-lg font-semibold mb-2 text-white group-hover:text-red-500 transition-colors">
+                  {post.data.title}
+                </h4>
+                <p class="text-gray-400 text-sm line-clamp-2">
+                  {post.data.excerpt}
+                </p>
+                <div class="mt-4 flex justify-between items-center">
+                  <span class="text-xs text-gray-500">
+                    {new Date(post.data.publishDate).toLocaleDateString('en-US', {
+                      year: 'numeric',
+                      month: 'short',
+                      day: 'numeric',
+                    })}
+                  </span>
+                  <span class="text-red-500 text-sm font-medium">Read more →</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+)}

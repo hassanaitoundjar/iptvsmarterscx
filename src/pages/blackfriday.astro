@@ -1,0 +1,308 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import HeroText from "~/components/widgets/HeroText.astro";
+import Prices from "~/components/widgets/Pricing.astro";
+import FAQs from "~/components/widgets/FAQs.astro";
+import Steps from "~/components/widgets/Steps.astro";
+import Features3 from "~/components/widgets/Features3.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+
+const metadata = {
+  title:
+    "Black Friday Sale: 50% Off IPTV Smarters Pro | Best IPTV Service Deal",
+  description:
+    "HUGE BLACK FRIDAY SAVINGS! Get 50% off the best IPTV service with IPTV Smarters Pro. Access 15,000+ channels and 56,000+ movies with Smart IPTV integration and IPTV Box support from $9.45/month. Limited time offer ends November 30, 2025.",
+  canonical: "https://iptvsmartproviders.com/blackfriday",
+  image: {
+    src: "~/assets/images/cmp/banner.webp",
+    alt: "IPTV Smarters Pro - Best IPTV Service Black Friday Deal",
+  },
+  openGraph: {
+    title: "Black Friday: 50% Off IPTV Smarters Pro | Best IPTV Service Deal",
+    description:
+      "Save big this Black Friday! Half price on the best IPTV service with IPTV Smarters Pro subscriptions. Premium entertainment with Smart IPTV and IPTV Box support at unbeatable prices.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "best iptv",
+    "iptv black friday",
+    "iptv sale",
+    "iptv discount",
+    "iptv box deal",
+    "smart iptv offer",
+    "iptv service sale",
+    "iptv providers discount",
+    "premium iptv deal",
+    "iptv subscription sale",
+  ],
+  alternates: {
+    canonical: "https://iptvsmartproviders.com/blackfriday",
+  },
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- HeroText Widget -->
+  <HeroText
+    tagline="BLACK FRIDAY SALE - 50% OFF!"
+    title="Biggest IPTV Smarters Pro Sale of the Year!"
+    subtitle="🎉 LIMITED TIME OFFER: Get premium entertainment at half price! Sale ends November 30, 2025. Don't miss out on these incredible savings!"
+  />
+
+  <!-- Pricing Widget -->
+  <Prices
+    title="Black Friday Special Offers"
+    subtitle="All plans 50% OFF - Lowest prices of the year!"
+    prices={[
+      {
+        title: "Monthly",
+        subtitle: "Perfect for trying our service - Was $18.95",
+        price: 10.95,
+        period: "per month",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Claim 50% Off Now",
+          href: "https://shoppy.gg/product/mucg2Rp",
+        },
+        hasRibbon: true,
+        ribbonTitle: "SAVE 50%",
+      },
+      {
+        title: "12 Months",
+        subtitle: "Best value - Was $59.95",
+        price: 49.95,
+        period: "12 months",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Best Deal - Save $30",
+          href: "https://shoppy.gg/product/0yxHy1r",
+        },
+        hasRibbon: true,
+        ribbonTitle: "BEST VALUE",
+      },
+      {
+        title: "6 Months",
+        subtitle: "Most popular - Was $39.95",
+        price: 29.95,
+        period: "6 months",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Claim Your Discount",
+          href: "https://shoppy.gg/product/w0qqMfY",
+        },
+        hasRibbon: true,
+        ribbonTitle: "POPULAR",
+      },
+    ]}
+  />
+
+  <!-- Features3 Widget -->
+  <Features3
+    title="Black Friday Bonus Features"
+    subtitle="Get these premium features at 50% off regular price"
+    columns={2}
+    items={[
+      {
+        title: "Multi-device Compatibility",
+        description:
+          "Watch on Smart TVs, phones, tablets, and more with IPTV Smarters Pro app.",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "High-Speed Servers",
+        description:
+          "Buffer-free streaming with our premium global server network.",
+        icon: "tabler:server",
+      },
+      {
+        title: "Secure Payment",
+        description:
+          "Protected payment processing for your IPTV Smarters subscription.",
+        icon: "tabler:shield-lock",
+      },
+      {
+        title: "Instant Activation",
+        description:
+          "Start streaming immediately after subscribing to IPTV Smarters Pro.",
+        icon: "tabler:rocket",
+      },
+      {
+        title: "Easy Upgrades",
+        description:
+          "Seamlessly upgrade your IPTV Smarters subscription plan anytime.",
+        icon: "tabler:chevrons-up",
+      },
+      {
+        title: "24/7 Support",
+        description:
+          "Round-the-clock technical assistance for all IPTV Smarters users.",
+        icon: "tabler:headset",
+      },
+    ]}
+    classes={{ container: "max-w-5xl" }}
+  />
+
+  <!-- Steps Widget -->
+  <Steps
+    title="Claim Your Black Friday Discount"
+    tagline="Simple Setup Process"
+    isReversed={true}
+    items={[
+      {
+        title: "Choose Your Plan",
+        description: "Select from our special Black Friday discounted plans",
+        icon: "tabler:number-1",
+      },
+      {
+        title: "Complete Purchase",
+        description: "Secure payment with 50% off discount applied",
+        icon: "tabler:number-2",
+      },
+      {
+        title: "Receive Credentials",
+        description: "Get instant access to your premium subscription",
+        icon: "tabler:number-3",
+      },
+      {
+        title: "Start Streaming",
+        description:
+          "Enjoy unlimited entertainment at the best price of the year",
+        icon: "tabler:number-4",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Black Friday Setup Process",
+    }}
+  />
+
+  <!-- FAQs Widget -->
+  <FAQs
+    title="Black Friday Sale FAQs"
+    subtitle="Common questions about our biggest sale of the year"
+    items={[
+      {
+        question: "How long does the Black Friday sale last?",
+        answer:
+          "Our Black Friday sale runs until November 30, 2025. After this date, prices will return to normal rates.",
+      },
+      {
+        question: "Can existing customers get the Black Friday discount?",
+        answer:
+          "Yes! Existing customers can take advantage of our Black Friday offers when renewing their subscription.",
+      },
+      {
+        question: "What devices support IPTV Smarters Pro?",
+        answer:
+          "IPTV Smarters Pro works on Android, iOS, Smart TVs, Fire TV, and many other devices. Our app is compatible with most modern streaming devices.",
+      },
+      {
+        question: "Is there a money-back guarantee?",
+        answer:
+          "Yes, we offer a satisfaction guarantee on all IPTV Smarters Pro subscriptions, backed by our 24/7 technical support.",
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    title="🎉 Don't Miss Out On 50% Savings!"
+    subtitle="Limited time offer - Get premium entertainment at the lowest price of the year. Sale ends November 30, 2025!"
+    actions={[
+      {
+        variant: "primary",
+        text: "Claim Your Black Friday Deal",
+        href: "#pricing",
+      },
+    ]}
+  />
+</Layout>

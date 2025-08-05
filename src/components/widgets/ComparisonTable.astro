@@ -1,0 +1,238 @@
+---
+interface Props {
+  title?: string;
+  subtitle?: string;
+  highlight?: string;
+  columns: string[];
+  rows: (string | number)[][];
+  popularIndex?: number; // Index of the popular plan
+  showBadges?: boolean; // Show "Popular" and "Best Value" badges
+}
+
+const {
+  title = '',
+  subtitle = '',
+  highlight = '',
+  columns = [],
+  rows = [],
+  popularIndex = 1,
+  showBadges = true,
+} = Astro.props;
+
+// Add badges to column headers
+const enhancedColumns = columns.map((col, index) => ({
+  title: col,
+  badge: showBadges && index === popularIndex ? 'Popular' : '',
+  highlight: index === popularIndex
+}));
+---
+
+<section class="scroll-mt-16" id="comparison">
+  <div class="px-4 py-16 mx-auto max-w-6xl lg:px-8 lg:py-20">
+    {(title || subtitle) && (
+      <div class="mb-10 md:mx-auto text-center md:mb-12 max-w-3xl">
+        {title && (
+          <h2
+            class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter mb-4 font-heading"
+            set:html={title}
+          />
+        )}
+        {subtitle && (
+          <p class="max-w-3xl mx-auto sm:text-center text-xl text-gray-600 dark:text-slate-400" set:html={subtitle} />
+        )}
+      </div>
+    )}
+    
+    <div class="overflow-x-auto">
+      <div class="inline-block min-w-full">
+        <div class="shadow-lg rounded-lg overflow-hidden">
+          <table class="min-w-full table-auto">
+            <thead>
+              <tr>
+                {enhancedColumns.map(({ title, badge, highlight }) => (
+                  <th class={`
+                    relative px-6 py-4 text-left text-sm font-semibold
+                    ${highlight ? 'bg-primary-50 dark:bg-primary-900/20' : 'bg-gray-50 dark:bg-gray-800'}
+                    transition-colors duration-300
+                  `}>
+                    <div class="flex flex-col gap-2">
+                      <span class={`text-base ${highlight ? 'text-primary-600 dark:text-primary-400' : 'text-gray-900 dark:text-white'}`}>
+                        {title}
+                      </span>
+                      {badge && (
+                        <span class="absolute top-0 right-0 transform -translate-y-1/2 px-3 py-1 bg-primary-500 text-white text-xs font-bold rounded-full shadow-md">
+                          {badge}
+                        </span>
+                      )}
+                    </div>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody class="bg-white dark:bg-slate-900 divide-y divide-gray-200 dark:divide-gray-700">
+              {rows.map((row) => (
+                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors duration-150">
+                  {row.map((cell, index) => (
+                    <td class={`
+                      px-6 py-4 text-sm
+                      ${index === popularIndex ? 'bg-primary-50 dark:bg-primary-900/20' : ''}
+                      ${index === 0 ? 'font-medium text-gray-900 dark:text-white' : 'text-gray-500 dark:text-gray-400'}
+                      ${cell === highlight ? 'text-primary-600 dark:text-primary-400 font-bold' : ''}
+                      ${typeof cell === 'string' && cell.startsWith('✓') ? 'text-green-500 dark:text-green-400' : ''}
+                      ${typeof cell === 'string' && cell.startsWith('✕') ? 'text-red-500 dark:text-red-400' : ''}
+                    `}>
+                      <div class="flex items-center gap-2">
+                        {typeof cell === 'string' && cell.startsWith('$') ? (
+                          <div class="flex flex-col">
+                            <span class="text-2xl font-bold text-gray-900 dark:text-white">{cell}</span>
+                            {index === popularIndex && <span class="text-xs text-primary-600 dark:text-primary-400">Best Value</span>}
+                          </div>
+                        ) : (
+                          <span>{cell}</span>
+                        )}
+                      </div>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  table {
+    border-spacing: 0;
+    border-collapse: separate;
+    border-radius: 0.75rem;
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+  }
+
+  th {
+    border-bottom: 2px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+  }
+
+  td {
+    border-right: 1px solid #e5e7eb;
+  }
+
+  td:last-child {
+    border-right: none;
+  }
+
+  tr:hover td {
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+
+  .dark tr:hover td {
+    background-color: rgba(255, 255, 255, 0.02);
+  }
+
+  /* Mobile Optimizations */
+  @media (max-width: 768px) {
+    .overflow-x-auto {
+      margin: 0 -1rem;
+      padding: 0 1rem;
+      scroll-padding: 0 1rem;
+      scroll-snap-type: x mandatory;
+    }
+
+    table {
+      border-radius: 0.5rem;
+    }
+
+    th, td {
+      padding: 0.75rem 1rem;
+      min-width: 200px;
+      scroll-snap-align: start;
+    }
+
+    th:first-child,
+    td:first-child {
+      position: sticky;
+      left: 0;
+      z-index: 20;
+      background-color: inherit;
+    }
+  }
+
+  /* Fancy Scrollbar */
+  .overflow-x-auto {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+
+  .overflow-x-auto::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .overflow-x-auto::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .overflow-x-auto::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 3px;
+  }
+
+  .dark .overflow-x-auto {
+    scrollbar-color: #475569 transparent;
+  }
+
+  .dark .overflow-x-auto::-webkit-scrollbar-thumb {
+    background-color: #475569;
+  }
+
+  /* Animations */
+  @keyframes highlight {
+    0% { background-color: transparent; }
+    50% { background-color: rgba(59, 130, 246, 0.1); }
+    100% { background-color: transparent; }
+  }
+
+  tr:target {
+    animation: highlight 2s ease-in-out;
+  }
+</style>
+
+<script>
+  // Add smooth scrolling to table on mobile
+  document.addEventListener('DOMContentLoaded', () => {
+    const table = document.querySelector('.overflow-x-auto');
+    if (table && window.innerWidth <= 768) {
+      let isScrolling = false;
+      let startX: number;
+      let scrollLeft: number;
+
+      table.addEventListener('mousedown', (e: MouseEvent) => {
+        isScrolling = true;
+        startX = e.pageX - (table as HTMLElement).offsetLeft;
+        scrollLeft = table.scrollLeft;
+      });
+
+      table.addEventListener('mouseleave', () => {
+        isScrolling = false;
+      });
+
+      table.addEventListener('mouseup', () => {
+        isScrolling = false;
+      });
+
+      table.addEventListener('mousemove', (e: MouseEvent) => {
+        if (!isScrolling) return;
+        e.preventDefault();
+        const x = e.pageX - (table as HTMLElement).offsetLeft;
+        const walk = (x - startX) * 2;
+        table.scrollLeft = scrollLeft - walk;
+      });
+    }
+  });
+</script>

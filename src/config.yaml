@@ -1,0 +1,73 @@
+site:
+  name: IPTV Smarters
+  site: "https://iptvsmartproviders.com/"
+  base: "/"
+  trailingSlash: false
+
+  googleSiteVerificationId: SMZClMu8s-8zwzfMQ1wok7x8ddHLyLhO4xVm_9XN8Fg
+  bingSiteVerificationId: C599E88324F1BF23B219798A653D00D7
+
+# Default SEO metadata
+metadata:
+  title:
+    default: IPTV Smarters Pro | Best IPTV Providers
+  template: "%s — IPTV Smarters Pro | Best IPTV Subscription & Providers"
+  description: "Experience Premium IPTV with 10,000+ Live Channels, Movies & Sports in HD/4K Quality. Best IPTV Subscription with Smart IPTV, IPTV Smarters Pro, and IPTV Box support. Enjoy Multi-device Support, 24/7 Customer Service & 99.9% Uptime. Compatible with Smart TV, Android, iOS & Firestick. Start Your 24-Hour Trial Today!"
+  robots:
+    index: true
+    follow: true
+  openGraph:
+    site_name: IPTV Smarters Pro | Best IPTV Providers
+    images:
+      - url: "~/assets/images/cmp/banner.webp"
+        width: 1200
+        height: 628
+    type: website
+  twitter:
+    handle: "@onwidget"
+    site: "@onwidget"
+    cardType: summary_large_image
+
+i18n:
+  language: en
+  textDirection: ltr
+
+apps:
+  blog:
+    isEnabled: true
+    postsPerPage: 6
+
+    post:
+      isEnabled: true
+      permalink: "/%slug%" # Variables: %slug%, %year%, %month%, %day%, %hour%, %minute%, %second%, %category%
+      robots:
+        index: true
+
+    list:
+      isEnabled: true
+      pathname: "blog" # Blog main path, you can change this to "articles" (/articles)
+      robots:
+        index: true
+
+    category:
+      isEnabled: true
+      pathname: "category" # Category main path /category/some-category, you can change this to "group" (/group/some-category)
+      robots:
+        index: true
+
+    tag:
+      isEnabled: true
+      pathname: "tag" # Tag main path /tag/some-tag, you can change this to "topics" (/topics/some-category)
+      robots:
+        index: false
+
+    isRelatedPostsEnabled: true
+    relatedPostsCount: 4
+
+analytics:
+  vendors:
+    googleAnalytics:
+      id: "G-YFE4VME95H"
+
+ui:
+  theme: "system" # Values: "system" | "light" | "dark" | "light:only" | "dark:only"

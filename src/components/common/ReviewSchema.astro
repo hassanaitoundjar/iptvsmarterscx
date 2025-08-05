@@ -1,0 +1,47 @@
+---
+interface Review {
+  author: string;
+  rating: number;
+  content: string;
+  date: string;
+}
+
+interface Props {
+  productName: string;
+  reviews: Review[];
+  aggregateRating?: {
+    ratingValue: number;
+    reviewCount: number;
+  };
+}
+
+const { productName, reviews, aggregateRating } = Astro.props;
+
+const reviewSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: productName,
+  review: reviews.map(review => ({
+    '@type': 'Review',
+    reviewRating: {
+      '@type': 'Rating',
+      ratingValue: review.rating
+    },
+    author: {
+      '@type': 'Person',
+      name: review.author
+    },
+    reviewBody: review.content,
+    datePublished: review.date
+  })),
+  ...(aggregateRating && {
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: aggregateRating.ratingValue,
+      reviewCount: aggregateRating.reviewCount
+    }
+  })
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(reviewSchema)} />

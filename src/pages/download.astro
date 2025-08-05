@@ -1,0 +1,626 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Hero2 from '~/components/widgets/Hero2.astro';
+import SchemaOrg from '~/components/common/SchemaOrg.astro';
+import VideoSchema from '~/components/common/VideoSchema.astro';
+import SeoMetadata from '~/components/common/SeoMetadata.astro';
+import { Icon } from 'astro-icon/components';
+import { Image } from 'astro:assets';
+
+// Import local images
+import androidPreview from '~/assets/images/iptv/iptv_website_window-1.png';
+import iosPreview from '~/assets/images/iptv/iptv-website_ios-1.png';
+import macPreview from '~/assets/images/iptv/website_iptv_mac-1.png';
+import windowsPreview from '~/assets/images/iptv/website_iptv_mac-1.png';
+import webPlayerPreview from '~/assets/images/iptv/website_iptv_mac-1.png';
+import smartTvPreview from '~/assets/images/iptv/website_iptv_mac-1.png';
+
+const metadata = {
+  title: 'Download IPTV Smarters Pro App | Best IPTV Player for All Devices',
+  description: 'Download the official IPTV Smarters Pro app for Android, iOS, Smart TV, and IPTV Box. Stream 15,000+ channels with the best IPTV service and subscription. Easy setup for IPTV stream on all devices.',
+  canonical: 'https://iptvsmartproviders.com/download',
+  image: {
+    src: '~/assets/images/cmp/download-banner.webp',
+    alt: 'IPTV Smarters Pro App Download',
+  },
+  keywords: [
+    'IPTV Smarters Pro',
+    'iptv smarters',
+    'iptv smarter pro',
+    'best iptv',
+    'iptv box',
+    'iptv subscription',
+    'iptv stream',
+    'smart iptv',
+    'iptv service',
+    'iptv providers',
+    'app download',
+    'android app',
+    'iOS app',
+    'smart TV app',
+    'firestick app',
+    'easy setup'
+  ]
+};
+
+const videoData = {
+  name: "IPTV Smarters Pro Installation Guide",
+  description: "Step-by-step tutorial on how to install and set up IPTV Smarters Pro on your device",
+  thumbnailUrl: "https://iptvsmartproviders.com/tutorial-thumbnail.jpg",
+  uploadDate: "2025-01-01",
+  duration: "PT5M",
+  contentUrl: "https://iptvsmartproviders.com/tutorial-video.mp4"
+};
+
+const downloadOptions = [
+  {
+    platform: 'Android IPTV App',
+    version: 'v4.0.4',
+    icon: 'tabler:brand-android',
+    image: androidPreview,
+    description: 'Download IPTV Smarters Pro for Android - The perfect IPTV player for your Android phone, tablet, or TV. Stream your IPTV content in HD quality.',
+    buttons: [
+      {
+        text: 'Download IPTV APK',
+        href: 'https://www.iptvsmarters.com/iptv-smarters-4.0.4.apk',
+        variant: 'primary',
+        icon: 'tabler:download',
+        style: 'android'
+      }
+
+    ]
+  },
+  {
+    platform: 'iOS IPTV App',
+    version: 'v1.1.3',
+    icon: 'tabler:brand-apple',
+    image: iosPreview,
+    description: 'Get IPTV Smarters Pro for iOS - Stream your IPTV channels on iPhone, iPad, and Apple TV with our premium IPTV player app.',
+    buttons: [
+      {
+        text: 'Download for iOS',
+        href: 'https://apps.apple.com/in/app/smarters-player-lite/id1628995509',
+        variant: 'primary',
+        icon: 'tabler:brand-apple',
+        style: 'apple'
+      }
+    ]
+  },
+  {
+    platform: 'MacOS IPTV App',
+    version: 'v1.0.8',
+    icon: 'tabler:brand-apple',
+    image: macPreview,
+    description: 'Download IPTV Smarters Pro for MacOS - The ultimate IPTV streaming experience on your Mac. Easy to use IPTV player with advanced features.',
+    buttons: [
+      {
+        text: 'Download IPTV Player',
+        href: 'https://www.iptvsmarters.com/IPTVSmartersPro-1.1.1.dmg',
+        variant: 'primary',
+        icon: 'tabler:download',
+        style: 'mac'
+      }
+    ]
+  },{
+    platform: 'Windows IPTV App',
+    version: 'v2.1.0',
+    icon: 'tabler:brand-windows',
+    image: windowsPreview,
+    description: 'Experience IPTV Smarters Pro on Windows - Watch your favorite channels with our powerful desktop player. Perfect for PC streaming.',
+    buttons: [
+      {
+        text: 'Download for Windows',
+        href: '#',
+        variant: 'primary',
+        icon: 'tabler:download',
+        style: 'windows'
+      }
+    ]
+  },
+  {
+    platform: 'Web Browser Player',
+    version: 'v3.0.0',
+    icon: 'tabler:world',
+    image: webPlayerPreview,
+    description: 'Access IPTV Smarters Pro directly from your browser. No installation needed - just log in and start streaming instantly.',
+    buttons: [
+      {
+        text: 'Launch Web Player',
+        href: '#',
+        variant: 'primary',
+        icon: 'tabler:player-play',
+        style: 'web'
+      }
+    ]
+  },
+  {
+    platform: 'Smart TV App',
+    version: 'v2.0.5',
+    icon: 'tabler:device-tv',
+    image: smartTvPreview,
+    description: 'Get IPTV Smarters Pro for your Smart TV. Available for Samsung, LG, and Android TV. Enjoy streaming on the big screen.',
+    buttons: [
+      {
+        text: 'Samsung ',
+        href: '#',
+        variant: 'primary',
+        icon: 'tabler:download',
+        style: 'samsung',
+        modalId: 'samsung-tv'
+
+
+      },
+      {
+        text: 'LG ',
+        href: '#',
+        variant: 'secondary',
+        icon: 'tabler:download',
+        style: 'lg',
+        modalId: 'lg-tv'
+
+      }
+    ]
+  }
+];
+
+const features = [
+  {
+    title: 'Multi-Screen Support',
+    description: 'Watch IPTV on multiple devices simultaneously',
+    icon: 'tabler:devices'
+  },
+  {
+    title: 'EPG Integration',
+    description: 'Built-in electronic program guide for channel listings',
+    icon: 'tabler:calendar'
+  },
+  {
+    title: 'Catch-up TV',
+    description: 'Never miss your favorite shows with catch-up feature',
+    icon: 'tabler:history'
+  },
+  {
+    title: 'Channel Categories',
+    description: 'Organize channels by category for easy navigation',
+    icon: 'tabler:folder'
+  },
+  {
+    title: 'Favorites List',
+    description: 'Create custom lists of your favorite channels',
+    icon: 'tabler:star'
+  },
+  {
+    title: 'Multi-Language',
+    description: 'Interface available in multiple languages',
+    icon: 'tabler:language'
+  }
+];
+
+const samsungSteps = [
+  {
+    title: 'Access the Source',
+    description: 'Press the Source button on your Samsung remote to get started.'
+
+  },
+  {
+    title: 'Download IPTV Smarters Pro',
+    description: 'Navigate to Search and type in "IPTV Smarters Pro" to download the app.'
+  },
+  {
+    title: 'Log In to the App',
+    description: 'Open the application and log in using your subscription details: Username, Password, and Portal URL.',
+    videoLink: 'https://www.youtube.com/watch?v=MI1nxoQ-rM0',
+    videoText: 'Watch Login Guide Video'
+  }
+];
+
+const lgSteps = [
+  {
+    title: 'Access the Home Menu',
+    description: 'Press the Home button on your LG remote to begin.'
+  },
+  {
+    title: 'Open the LG Content Store',
+    description: 'Navigate to the LG Content Store and open it.'
+  },
+  {
+    title: 'Download IPTV Smarters Pro',
+    description: 'Select the Search button and type in IPTV Smarters Pro to download the app.'
+  },
+  {
+    title: 'Log In to the Application',
+    description: 'Open the application and log in using your subscription details: Username, Password, and Portal URL.',
+    videoLink: 'https://www.youtube.com/watch?v=oxhg1sFBeYo',
+    videoText: 'Watch Login Guide Video'
+  }
+];
+
+---
+
+<Layout metadata={metadata}>
+  <SeoMetadata
+    page="download"
+    customKeywords={metadata.keywords}
+    image={{
+      src: metadata.image.src,
+      alt: metadata.image.alt
+    }}
+  />
+
+  <SchemaOrg
+    type="softwareApplication"
+    title={metadata.title}
+    description={metadata.description}
+    image={metadata.image.src}
+    canonicalURL={metadata.canonical}
+    applicationCategory="EntertainmentApplication"
+    operatingSystem="Android, iOS, Windows, macOS, Smart TV"
+    price={0}
+    currency="USD"
+  />
+
+  <VideoSchema
+    name={videoData.name}
+    description={videoData.description}
+    thumbnailUrl={videoData.thumbnailUrl}
+    uploadDate={videoData.uploadDate}
+    duration={videoData.duration}
+    contentUrl={videoData.contentUrl}
+  />
+
+  <!-- Hero2 Widget -->
+  <Hero2
+    image={{ src: '~/assets/images/cmp/banner.webp', alt: 'IPTV Smarters Pro App Download' }}
+    title="Download IPTV Smarters Pro"
+    subtitle="Get started with the best IPTV streaming experience. Download our official app for your device."
+  >
+    <Fragment slot="description">
+      IPTV Smarters Pro is compatible with all major platforms including Android, iOS, Smart TVs, and more.
+      Enjoy seamless streaming with our user-friendly interface and powerful features.
+    </Fragment>
+  </Hero2>
+
+  <section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 lg:py-20 max-w-6xl">
+    <!-- <div class="mb-10 md:mx-auto text-center md:mb-12 max-w-3xl">
+      <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter mb-4 font-heading">
+        Download IPTV Smarters Pro - Premium IPTV Player
+      </h1>
+      <p class="text-xl text-gray-600 dark:text-slate-400">
+        The most trusted IPTV player app for all your streaming needs
+      </p>
+    </div> -->
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      {downloadOptions.map(option => (
+        <div class="relative flex flex-col p-6 bg-white dark:bg-slate-900 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+          <!-- Icon and title section with enhanced styling -->
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary-50 dark:bg-gray-800 mr-3">
+              <Icon name={option.icon} class="w-6 h-6 text-primary-600 dark:text-primary-400" />
+            </div>
+            <div>
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">{option.platform}</h2>
+              <p class="text-sm text-gray-600 dark:text-gray-400">
+                Latest Version {option.version}
+              </p>
+            </div>
+          </div>
+
+          <!-- Image section with hover effect -->
+          <div class="mb-6 overflow-hidden rounded-lg">
+            <Image
+              src={option.image}
+              alt={`IPTV Smarters Pro ${option.platform} Preview`}
+              width={400}
+              height={300}
+              class="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </div>
+
+          <p class="mb-6 text-gray-700 dark:text-gray-300 flex-grow">
+            {option.description}
+          </p>
+
+          <!-- Enhanced buttons section -->
+          <!-- Replace the existing buttons section with this updated version -->
+<div class="flex flex-col sm:flex-row gap-3 mt-auto">
+  {option.buttons.map(button => (
+    button.modalId ? (
+      <button
+        type="button"
+        onclick={`document.getElementById('${button.modalId}-modal').classList.remove('hidden')`}
+        class={`
+          inline-flex items-center justify-center
+          px-5 py-2.5 rounded-lg
+          text-sm font-medium
+          transition-all duration-200
+          shadow-sm hover:shadow-md
+          w-full sm:w-auto
+          ${button.style === 'samsung' ?
+            'bg-[#1428A0] hover:bg-[#001e96] text-white' :
+            button.style === 'lg' ?
+            'bg-[#A50034] hover:bg-[#8a0034] text-white' :
+            'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
+          }
+          hover:-translate-y-0.5 active:translate-y-0
+          hover:ring-2 hover:ring-offset-2
+          ${button.style === 'samsung' ?
+            'hover:ring-[#1428A0]' :
+            button.style === 'lg' ?
+            'hover:ring-[#A50034]' :
+            'hover:ring-primary-500'
+          }
+          group
+        `}
+      >
+        <Icon
+          name={button.icon}
+          class="w-5 h-5 mr-2 transition-transform group-hover:scale-110 text-white"
+        />
+        <span class="whitespace-nowrap">{button.text}</span>
+      </button>
+    ) : (
+      <a
+        href={button.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={`
+          inline-flex items-center justify-center
+          px-5 py-2.5 rounded-lg
+          text-sm font-medium
+          transition-all duration-200
+          shadow-sm hover:shadow-md
+          w-full sm:w-auto
+          ${button.style === 'apple' ?
+            'bg-black dark:bg-white text-white dark:text-black hover:bg-gray-900 dark:hover:bg-gray-100' :
+          button.style === 'google' ?
+            'bg-primary-600 dark:bg-primary-500 text-white hover:bg-primary-700 dark:hover:bg-primary-600' :
+          button.style === 'android' ?
+            'bg-[#3DDC84] hover:bg-[#32b66e] text-black' :
+          button.style === 'windows' ?
+            'bg-[#00A4EF] hover:bg-[#0078D4] text-white' :
+          button.style === 'web' ?
+            'bg-gradient-to-r from-blue-500 to-indigo-500 hover:from-blue-600 hover:to-indigo-600 text-white' :
+            'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
+          }
+          hover:-translate-y-0.5 active:translate-y-0
+          hover:ring-2 hover:ring-offset-2
+          ${button.style === 'apple' ?
+            'hover:ring-black dark:hover:ring-white' :
+          button.style === 'windows' ?
+            'hover:ring-[#00A4EF]' :
+          button.style === 'web' ?
+            'hover:ring-blue-500' :
+            'hover:ring-primary-500'
+          }
+          group
+        `}
+      >
+        <Icon
+          name={button.icon}
+          class={`
+            w-5 h-5 mr-2 transition-transform group-hover:scale-110
+            ${button.style === 'apple' ?
+              'text-white dark:text-black' :
+              button.style === 'android' ?
+              'text-black' :
+              'text-white'
+            }
+          `}
+        />
+        <span class="whitespace-nowrap">{button.text}</span>
+      </a>
+    )
+  ))}
+</div>
+      </div>
+    ))}
+  </div>
+
+    <div class="mt-12 text-center">
+      <h2 class="text-2xl font-bold mb-4">IPTV Smarters Pro System Requirements</h2>
+      <div class="grid md:grid-cols-3 gap-6 max-w-3xl mx-auto">
+        <div class="p-4 bg-white dark:bg-slate-900 rounded-lg shadow">
+          <h3 class="font-bold mb-2">Android IPTV Player</h3>
+          <p>Android 5.0 or higher</p>
+        </div>
+        <div class="p-4 bg-white dark:bg-slate-900 rounded-lg shadow">
+          <h3 class="font-bold mb-2">iOS IPTV Player</h3>
+          <p>iOS 12.0 or higher</p>
+        </div>
+        <div class="p-4 bg-white dark:bg-slate-900 rounded-lg shadow">
+          <h3 class="font-bold mb-2">MacOS IPTV Player</h3>
+          <p>MacOS 10.15 or higher</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="   py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        Why Choose IPTV Smarters Pro?
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {features.map(feature => (
+          <div class="bg-white dark:bg-gray-900 p-6 rounded-lg shadow-lg">
+            <div class="flex items-center mb-4">
+              <Icon name={feature.icon} class="w-8 h-8 text-primary-600" />
+              <h3 class="text-xl font-semibold ml-3">{feature.title}</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-400">{feature.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Start Streaming with IPTV Smarters Pro</h2>
+        <p class="text-xl text-gray-600 dark:text-gray-400">
+          Three simple steps to get started with your IPTV experience
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="bg-primary-100 dark:bg-primary-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-primary-600">1</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Download</h3>
+          <p class="text-gray-600 dark:text-gray-400">
+            Choose your platform and download IPTV Smarters Pro
+          </p>
+        </div>
+
+        <div class="text-center">
+          <div class="bg-primary-100 dark:bg-primary-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-primary-600">2</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Install</h3>
+          <p class="text-gray-600 dark:text-gray-400">
+            Follow our simple installation guide for your device
+          </p>
+        </div>
+
+        <div class="text-center">
+          <div class="bg-primary-100 dark:bg-primary-900 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-primary-600">3</span>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Stream</h3>
+          <p class="text-gray-600 dark:text-gray-400">
+            Enter your IPTV credentials and start watching
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class=" py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Frequently Asked Questions</h2>
+        <p class="text-xl text-gray-600 dark:text-gray-400">
+          Common questions about IPTV Smarters Pro
+        </p>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-4">
+        {[
+          {
+            q: 'What devices support IPTV Smarters Pro?',
+            a: 'IPTV Smarters Pro supports Android phones/tablets, Android TV, iOS devices, Apple TV, and MacOS computers.'
+          },
+          {
+            q: 'Is IPTV Smarters Pro free to download?',
+            a: 'Yes, IPTV Smarters Pro is free to download. However, you need an IPTV subscription from a provider to stream content.'
+          },
+          {
+            q: 'Can I use multiple devices with one account?',
+            a: 'Yes, IPTV Smarters Pro supports multiple devices. The exact number depends on your IPTV service provider.'
+          }
+        ].map((faq, index) => (
+          <div class="border border-gray-200 dark:border-gray-700 rounded-lg">
+            <button
+              class="w-full px-4 py-3 text-left bg-white dark:bg-gray-900 hover:bg-gray-50 dark:hover:bg-gray-800 rounded-lg flex justify-between items-center"
+              onclick={`document.getElementById('faq-${index}').classList.toggle('hidden')`}
+            >
+              <span class="font-semibold">{faq.q}</span>
+              <Icon name="tabler:chevron-down" class="w-5 h-5" />
+            </button>
+            <div id={`faq-${index}`} class="hidden px-4 py-3 bg-white dark:bg-gray-900">
+              <p class="text-gray-600 dark:text-gray-400">{faq.a}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+</Layout>
+
+<!-- Samsung TV Installation Modal -->
+<div id="samsung-tv-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+  <div class="bg-white dark:bg-gray-900 rounded-lg max-w-lg w-full max-h-[90vh] overflow-y-auto">
+    <div class="p-6">
+      <div class="flex justify-between items-center mb-6">
+        <h3 class="text-2xl font-bold">Samsung TV Installation Guide</h3>
+        <button onclick="document.getElementById('samsung-tv-modal').classList.add('hidden')" class="text-gray-500 hover:text-gray-700">
+          <Icon name="tabler:x" class="w-6 h-6" />
+        </button>
+      </div>
+
+      <div class="space-y-6">
+        {samsungSteps.map((step, index) => (
+          <div class="border-b border-gray-200 dark:border-gray-700 pb-4 last:border-0">
+            <div class="flex items-start">
+              <div class="bg-primary-100 dark:bg-primary-900 rounded-full w-8 h-8 flex items-center justify-center mt-1 mr-3">
+                <span class="text-lg font-bold text-primary-600">{index + 1}</span>
+              </div>
+              <div>
+                <h4 class="text-lg font-semibold mb-2">{step.title}</h4>
+                <p class="text-gray-600 dark:text-gray-400 mb-2">{step.description}</p>
+                {step.videoLink && (
+                  <a href={step.videoLink} target="_blank" class="inline-flex items-center text-primary-600 hover:text-primary-700">
+                    <Icon name="tabler:video" class="w-5 h-5 mr-2" />
+                    {step.videoText}
+                  </a>
+                )}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="mt-6 flex justify-end">
+        <a href="/subscription" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 shadow-sm hover:shadow-md bg-primary-600 hover:bg-primary-700 text-white">
+          Get Subscription
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LG TV Installation Modal -->
+<div id="lg-tv-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+  <div class="bg-white dark:bg-gray-900 rounded-lg max-w-lg w-full max-h-[90vh] overflow-y-auto">
+    <div class="p-6">
+      <div class="flex justify-between items-center mb-6">
+        <h3 class="text-2xl font-bold">LG TV Installation Guide</h3>
+        <button onclick="document.getElementById('lg-tv-modal').classList.add('hidden')" class="text-gray-500 hover:text-gray-700">
+          <Icon name="tabler:x" class="w-6 h-6" />
+        </button>
+      </div>
+
+      <div class="space-y-6">
+        {lgSteps.map((step, index) => (
+          <div class="border-b border-gray-200 dark:border-gray-700 pb-4 last:border-0">
+            <div class="flex items-start">
+              <div class="bg-primary-100 dark:bg-primary-900 rounded-full w-8 h-8 flex items-center justify-center mt-1 mr-3">
+                <span class="text-lg font-bold text-primary-600">{index + 1}</span>
+              </div>
+              <div>
+                <h4 class="text-lg font-semibold mb-2">{step.title}</h4>
+                <p class="text-gray-600 dark:text-gray-400 mb-2">{step.description}</p>
+                {step.videoLink && (
+                  <a href={step.videoLink} target="_blank" class="inline-flex items-center text-primary-600 hover:text-primary-700">
+                    <Icon name="tabler:video" class="w-5 h-5 mr-2" />
+                    {step.videoText}
+                  </a>
+                )}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="mt-6 flex justify-end">
+        <a href="/subscription" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 shadow-sm hover:shadow-md bg-primary-600 hover:bg-primary-700 text-white">
+          Get Subscription
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,352 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import HeroText from "~/components/widgets/HeroText.astro";
+import Prices from "~/components/widgets/Pricing.astro";
+import FAQs from "~/components/widgets/FAQs.astro";
+import Steps from "~/components/widgets/Steps.astro";
+import Features3 from "~/components/widgets/Features3.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import { paymentLinks } from "~/config/pricing";
+
+const metadata = {
+  title: "Renew IPTV Smarters Pro Subscription | Best IPTV Service Renewal",
+  description:
+    "Renew your IPTV Smarters Pro subscription with 30% discount. Continue enjoying the best IPTV service with Smart IPTV integration, IPTV Box support, and premium channels at a special renewal rate.",
+  canonical: "https://iptvsmartproviders.com/renew",
+  openGraph: {
+    title: "IPTV Smarters Pro Renewal | Best IPTV Service Special Discount",
+    description:
+      "Exclusive renewal offers for existing IPTV Smarters Pro subscribers. Save 30% on your renewal of the best IPTV service with Smart IPTV and IPTV Box support.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "best iptv",
+    "iptv renewal",
+    "iptv subscription renewal",
+    "iptv service renewal",
+    "iptv box renewal",
+    "smart iptv renewal",
+    "iptv providers renewal",
+    "premium iptv renewal",
+    "iptv discount",
+    "iptv subscription extension",
+    "renew iptv subscription",
+    "iptv renewal discount",
+    "extend iptv subscription",
+    "iptv resubscribe",
+    "iptv renewal offer",
+    "iptv renewal code",
+    "iptv renewal price",
+    "iptv renewal deal",
+    "renew iptv account",
+    "iptv subscription expiring",
+    "iptv loyalty discount",
+    "iptv renewal process",
+    "how to renew iptv subscription",
+    "iptv subscription renewal options",
+    "best iptv renewal deals 2025",
+    "iptv service extension",
+    "renew iptv smarters pro",
+    "iptv renewal without interruption",
+    "instant iptv renewal",
+    "automatic iptv renewal",
+    "iptv renewal same account",
+    "iptv subscription continuation",
+    "iptv renewal special offer",
+    "iptv renewal customer loyalty",
+    "renew iptv channels",
+    "iptv subscription about to expire",
+    "iptv renewal payment methods",
+    "extend iptv service period",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv adult movies",
+    "iptv adult shows",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+  ],
+  alternates: {
+    canonical: "https://iptvsmartproviders.com/renew",
+  },
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- HeroText Widget -->
+  <HeroText
+    tagline="Exclusive Renewal Offer"
+    title="Renew & Save 30% on Your Subscription"
+    subtitle="Special discounted rates for our loyal IPTV Smarters Pro subscribers. Continue enjoying premium entertainment for less."
+  />
+
+  <!-- Pricing Section -->
+  <Prices
+    id="pricing"
+    title="IPTV Smarters Subscription Plans"
+    subtitle="Choose the perfect plan for your entertainment needs"
+    prices={[
+      {
+        title: "Monthly",
+        subtitle: "Perfect for trying our service",
+        price: paymentLinks.monthPrice,
+        period: "per month",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          // text: 'Pay with PayPal',
+          href: paymentLinks.monthly,
+        },
+      },
+      {
+        title: "12 Months",
+        subtitle: "Best value for money",
+        price: paymentLinks.oneYearPrice,
+        period: "12 months",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          href: paymentLinks.annual,
+        },
+        hasRibbon: true,
+        // ribbonTitle: 'popular',
+      },
+      {
+        title: "6 Months",
+        subtitle: "Most popular choice",
+        price: paymentLinks.sixMonthsPrice,
+        period: "6 months",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          href: paymentLinks.sixMonths,
+        },
+      },
+    ]}
+  />
+
+  <!-- Features3 Widget -->
+  <Features3
+    title="Renewal Benefits"
+    subtitle="Why renew your IPTV Smarters Pro subscription"
+    columns={2}
+    items={[
+      {
+        title: "Exclusive 30% Discount",
+        description:
+          "Special reduced rates for loyal subscribers renewing their plans.",
+        icon: "tabler:discount-check",
+      },
+      {
+        title: "Keep Your Settings",
+        description:
+          "Maintain all your favorites, playlists, and personalized preferences.",
+        icon: "tabler:settings",
+      },
+      {
+        title: "No Service Interruption",
+        description:
+          "Seamless continuation of your streaming service with instant renewal.",
+        icon: "tabler:player-play",
+      },
+      {
+        title: "Priority Support",
+        description:
+          "Get preferential support access as a returning subscriber.",
+        icon: "tabler:headset",
+      },
+      {
+        title: "Flexible Duration",
+        description:
+          "Choose between monthly, quarterly, or annual renewal periods.",
+        icon: "tabler:calendar",
+      },
+      {
+        title: "Instant Activation",
+        description:
+          "Your renewed service is activated immediately upon payment.",
+        icon: "tabler:rocket",
+      },
+    ]}
+    classes={{ container: "max-w-5xl" }}
+  />
+
+  <!-- Steps Widget -->
+  <Steps
+    title="Quick Renewal Process"
+    tagline="Simple Renewal Steps"
+    isReversed={true}
+    items={[
+      {
+        title: "Enter Your ID",
+        description: "Input your current subscription ID",
+        icon: "tabler:number-1",
+      },
+      {
+        title: "Select Period",
+        description: "Choose your renewal duration",
+        icon: "tabler:number-2",
+      },
+      {
+        title: "Apply Discount",
+        description: "30% off applied automatically",
+        icon: "tabler:number-3",
+      },
+      {
+        title: "Complete Payment",
+        description: "Pay securely and continue streaming",
+        icon: "tabler:number-4",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Renewal Process",
+    }}
+  />
+
+  <!-- FAQs Widget -->
+  <FAQs
+    title="Renewal FAQs"
+    subtitle="Common questions about renewing your subscription"
+    items={[
+      {
+        question: "When should I renew my subscription?",
+        answer:
+          "You can renew anytime before your current subscription expires. We recommend renewing a few days before expiry to ensure uninterrupted service.",
+      },
+      {
+        question: "Is the 30% discount available on all plans?",
+        answer:
+          "Yes, the 30% renewal discount applies to all subscription plans - Basic, Premium, and Ultimate.",
+      },
+      {
+        question: "Can I change my plan when renewing?",
+        answer:
+          "Yes, you can upgrade or downgrade your plan during renewal while still enjoying the 30% discount.",
+      },
+      {
+        question: "How does the renewal process work?",
+        answer:
+          "Simply enter your subscription ID, choose your renewal period, and complete the payment. Your service will continue seamlessly with the renewed subscription.",
+      },
+      {
+        question: "Will I keep my current settings after renewal?",
+        answer:
+          "Yes, all your favorites, playlists, and personalized settings will remain exactly as they are after renewal.",
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    title="Ready to Renew and Save 30%?"
+    subtitle="Don't miss out on this exclusive renewal offer. Continue enjoying premium entertainment at a special price."
+    actions={[
+      {
+        variant: "primary",
+        text: "Renew Now",
+        href: "/renew",
+      },
+      {
+        text: "Contact Support",
+        href: "/contact",
+      },
+    ]}
+  />
+</Layout>

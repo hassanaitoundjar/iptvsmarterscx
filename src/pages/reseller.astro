@@ -1,0 +1,302 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import HeroText from "~/components/widgets/HeroText.astro";
+import Prices from "~/components/widgets/Pricing.astro";
+import FAQs from "~/components/widgets/FAQs.astro";
+import Steps from "~/components/widgets/Steps.astro";
+import Features3 from "~/components/widgets/Features3.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+
+const metadata = {
+  title: "IPTV Smarters Pro Reseller Program | Best IPTV Service Business",
+  description:
+    "Join our IPTV Smarters Pro reseller program and start your own IPTV business. Get wholesale prices on the best IPTV service with Smart IPTV integration, IPTV Box support, and premium IPTV streams. Automated tools and dedicated support to grow your IPTV business.",
+  canonical: "https://iptvsmartproviders.com/reseller",
+  openGraph: {
+    title: "IPTV Smarters Pro Reseller Program | Best IPTV Service Business",
+    description:
+      "Become an IPTV Smarters Pro reseller with our premium wholesale packages. High margins, automated tools, and 24/7 support for the best IPTV service.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "best iptv",
+    "iptv reseller",
+    "iptv business",
+    "iptv wholesale",
+    "iptv box reseller",
+    "smart iptv reseller",
+    "iptv service reseller",
+    "iptv providers business",
+    "premium iptv reseller",
+    "iptv reseller program",
+  ],
+  alternates: {
+    canonical: "https://iptvsmartproviders.com/reseller",
+  },
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- HeroText Widget -->
+  <HeroText
+    tagline="IPTV Reseller Program"
+    title="Start Your Own IPTV Business"
+    subtitle="Join our reseller program and earn competitive commissions while providing premium IPTV services to your customers."
+  />
+
+  <!-- Pricing Widget -->
+  <Prices
+    title="Reseller Packages"
+    subtitle="Choose your wholesale package and start selling today"
+    prices={[
+      {
+        title: "Starter",
+        subtitle: "Perfect for beginners",
+        price: 199.95,
+        period: "per month",
+        items: [
+          {
+            description: "50 Credits",
+          },
+          {
+            description: "Reseller Control Panel",
+          },
+          {
+            description: "White Label Solution",
+          },
+          {
+            description: "API Integration",
+          },
+          {
+            description: "Bulk Account Creation",
+          },
+          {
+            description: "Technical Support",
+          },
+          {
+            description: "Marketing Materials",
+          },
+          {
+            description: "24/7 Priority Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Start Reselling",
+          href: "https://shoppy.gg/reseller/starter",
+        },
+      },
+      {
+        title: "Professional",
+        subtitle: "Most popular choice",
+        price: 499.95,
+        period: "per month",
+        items: [
+          {
+            description: "150 Credits",
+          },
+          {
+            description: "Reseller Control Panel",
+          },
+          {
+            description: "White Label Solution",
+          },
+          {
+            description: "API Integration",
+          },
+          {
+            description: "Bulk Account Creation",
+          },
+          {
+            description: "Technical Support",
+          },
+          {
+            description: "Marketing Materials",
+          },
+          {
+            description: "Premium Support",
+          },
+          {
+            description: "Custom Branding",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Choose Professional",
+          href: "https://shoppy.gg/reseller/pro",
+        },
+        hasRibbon: true,
+      },
+      {
+        title: "Enterprise",
+        subtitle: "For serious businesses",
+        price: 999.95,
+        period: "per month",
+        items: [
+          {
+            description: "400 Credits",
+          },
+          {
+            description: "Reseller Control Panel",
+          },
+          {
+            description: "White Label Solution",
+          },
+          {
+            description: "API Integration",
+          },
+          {
+            description: "Bulk Account Creation",
+          },
+          {
+            description: "Technical Support",
+          },
+          {
+            description: "Marketing Materials",
+          },
+          {
+            description: "VIP Support",
+          },
+          {
+            description: "Custom Development",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Get Enterprise",
+          href: "https://shoppy.gg/reseller/enterprise",
+        },
+      },
+    ]}
+  />
+
+  <!-- Features3 Widget -->
+  <Features3
+    title="Reseller Benefits"
+    subtitle="Everything you need to run a successful IPTV business"
+    columns={2}
+    items={[
+      {
+        title: "High Profit Margins",
+        description:
+          "Set your own prices and enjoy generous profit margins with our wholesale rates.",
+        icon: "tabler:chart-arrows-vertical",
+      },
+      {
+        title: "Automated System",
+        description:
+          "Manage your business efficiently with our automated reseller control panel.",
+        icon: "tabler:settings-automation",
+      },
+      {
+        title: "White Label Solution",
+        description:
+          "Sell under your own brand with our complete white label solution.",
+        icon: "tabler:award",
+      },
+      {
+        title: "API Access",
+        description:
+          "Integrate our services with your existing systems using our robust API.",
+        icon: "tabler:api",
+      },
+      {
+        title: "Marketing Support",
+        description:
+          "Get ready-to-use marketing materials and promotional content.",
+        icon: "tabler:social",
+      },
+      {
+        title: "Priority Support",
+        description: "Dedicated support team for all your business needs.",
+        icon: "tabler:headset",
+      },
+    ]}
+    classes={{ container: "max-w-5xl" }}
+  />
+
+  <!-- Steps Widget -->
+  <Steps
+    title="Getting Started as a Reseller"
+    tagline="Simple Setup Process"
+    isReversed={true}
+    items={[
+      {
+        title: "Choose Your Package",
+        icon: "tabler:number-1",
+      },
+      {
+        title: "Complete Registration",
+        icon: "tabler:number-2",
+      },
+      {
+        title: "Access Control Panel",
+        icon: "tabler:number-3",
+      },
+      {
+        title: "Set Up Your Brand",
+        icon: "tabler:number-4",
+      },
+      {
+        title: "Add Credits",
+        icon: "tabler:number-5",
+      },
+      {
+        title: "Start Selling",
+        icon: "tabler:number-6",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/reseller/dashboard.jpeg",
+      alt: "IPTV Reseller Dashboard",
+    }}
+  />
+
+  <!-- FAQs Widget -->
+  <FAQs
+    title="Reseller Program FAQs"
+    subtitle="Common questions about our reseller program"
+    items={[
+      {
+        question: "How do credits work?",
+        answer:
+          "Credits are used to create customer subscriptions. One credit typically equals one month of service for one customer.",
+      },
+      {
+        question: "Can I use my own branding?",
+        answer:
+          "Yes, our white label solution allows you to use your own brand name, logo, and customize the appearance of your service.",
+      },
+      {
+        question: "What is the minimum commitment?",
+        answer:
+          "There is no minimum commitment. You can start with our Starter package and upgrade as your business grows.",
+      },
+      {
+        question: "Do you provide technical support for my customers?",
+        answer:
+          "Yes, we provide 24/7 technical support for both you and your customers, ensuring smooth service delivery.",
+      },
+      {
+        question: "How do I handle billing?",
+        answer:
+          "You have complete control over billing. Set your own prices and handle payments through your preferred payment processor.",
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    title="Ready to Start Your IPTV Business?"
+    subtitle="Join our reseller program today and start building your own successful IPTV business."
+    actions={[
+      {
+        variant: "primary",
+        text: "Become a Reseller",
+        href: "/reseller-signup",
+      },
+    ]}
+  />
+</Layout>

@@ -1,0 +1,265 @@
+---
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import Content from "~/components/widgets/Content.astro";
+import Features2 from "~/components/widgets/Features2.astro";
+import Hero from "~/components/widgets/Hero.astro";
+import Testimonials from "~/components/widgets/Testimonials.astro";
+import Layout from "~/layouts/PageLayout.astro";
+
+const metadata = {
+  title: "IPTV Smarters Pro Services | Best IPTV Box & Stream Solutions",
+  description:
+    "Explore premium IPTV Smarters Pro services. Access 15,000+ channels with the best IPTV subscription. Smart IPTV integration, IPTV Box support, and high-quality IPTV streams with 99.9% uptime.",
+  canonical: "https://iptvsmartproviders.com/services",
+  openGraph: {
+    title: "IPTV Smarters Pro Services | Best IPTV Providers & Solutions",
+    description:
+      "Get access to premium streaming with IPTV Smarters Pro. Best IPTV service with HD channels, movies, sports, and Smart IPTV integration.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "iptv smarter pro",
+    "best iptv",
+    "iptv box",
+    "iptv subscription",
+    "iptv stream",
+    "smart iptv",
+    "iptv service",
+    "iptv providers",
+    "iptv solutions",
+    "premium iptv",
+    "iptv adult",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv adult movies",
+    "iptv adult shows",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+  ],
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero Widget -->
+  <Hero
+    tagline="Premium IPTV Services"
+    title="Experience Ultimate Entertainment with IPTV Smarters Pro"
+    subtitle="Discover our premium IPTV Smarters subscription services featuring extensive channel listings, VOD content, and cutting-edge streaming technology. Enjoy seamless entertainment across all your devices."
+    actions={[
+      { variant: "primary", text: "Start Streaming", href: "/pricing" },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Streaming Service",
+    }}
+  />
+
+  <!-- Features2 Widget -->
+  <Features2
+    title="Premium IPTV Smarters Features"
+    subtitle="Explore our comprehensive streaming solutions designed for ultimate entertainment"
+    columns={3}
+    items={[
+      {
+        title: "Live TV Channels",
+        description:
+          "Access 10,000+ live channels from around the world. Sports, news, entertainment, and international content available 24/7.",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "Video on Demand",
+        description:
+          "Extensive library of movies and TV shows. New content added regularly to keep you entertained.",
+        icon: "tabler:movie",
+      },
+      {
+        title: "Multi-Device Support",
+        description:
+          "Stream on Smart TVs, smartphones, tablets, and more. Perfect synchronization across all your devices.",
+        icon: "tabler:devices",
+      },
+      {
+        title: "EPG Integration",
+        description:
+          "Complete electronic program guide with detailed scheduling and program information.",
+        icon: "tabler:calendar",
+      },
+      {
+        title: "HD & 4K Quality",
+        description:
+          "Crystal clear streaming quality with support for HD and 4K content where available.",
+        icon: "tabler:brightness",
+      },
+      {
+        title: "Catch-up TV",
+        description:
+          "Never miss your favorite shows with our catch-up feature. Watch content from the last 7 days.",
+        icon: "tabler:history",
+      },
+      {
+        title: "Sports Coverage",
+        description:
+          "Premium sports channels and exclusive sporting events from around the world.",
+        icon: "tabler:ball-football",
+      },
+      {
+        title: "International Content",
+        description:
+          "Multi-language support with channels and content from various countries and regions.",
+        icon: "tabler:world",
+      },
+      {
+        title: "24/7 Support",
+        description:
+          "Round-the-clock technical assistance for uninterrupted streaming experience.",
+        icon: "tabler:headset",
+      },
+    ]}
+  />
+
+  <!-- Content Widget -->
+  <Content
+    isReversed
+    items={[
+      {
+        title: "High-Performance Servers",
+        description:
+          "Experience buffer-free streaming with our high-speed server infrastructure.",
+        icon: "tabler:server",
+      },
+      {
+        title: "Easy Setup Process",
+        description:
+          "Quick and simple installation on all supported devices with our user-friendly interface.",
+        icon: "tabler:settings",
+      },
+      {
+        title: "Regular Updates",
+        description:
+          "Continuous updates to channels, content library, and features to enhance your experience.",
+        icon: "tabler:refresh",
+      },
+      {
+        title: "Secure Streaming",
+        description:
+          "Enhanced security protocols to protect your streaming activity and personal information.",
+        icon: "tabler:shield-lock",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Features",
+    }}
+  >
+    <Fragment slot="content">
+      <h3
+        class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2"
+      >
+        Advanced Features
+      </h3>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget -->
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: "Cost-Effective",
+        description:
+          "Premium entertainment at competitive prices with flexible subscription options.",
+        icon: "tabler:coin",
+      },
+      {
+        title: "Instant Access",
+        description:
+          "Start streaming immediately after subscribing with instant account activation.",
+        icon: "tabler:rocket",
+      },
+      {
+        title: "No Contract",
+        description:
+          "Flexible subscription plans with no long-term commitments required.",
+        icon: "tabler:certificate",
+      },
+      {
+        title: "Regular Updates",
+        description:
+          "New channels and content added regularly to keep your entertainment fresh.",
+        icon: "tabler:refresh",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Benefits",
+    }}
+  >
+    <Fragment slot="content">
+      <h3
+        class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2"
+      >
+        Service Benefits
+      </h3>
+    </Fragment>
+  </Content>
+
+  <!-- Testimonials Widget -->
+  <Testimonials
+    title="Customer Reviews"
+    testimonials={[
+      {
+        testimonial:
+          "IPTV Smarters Pro has transformed my entertainment experience. The channel selection is incredible, and the streaming quality is consistently excellent.",
+        name: "Michael Chen",
+        job: "Premium Subscriber",
+        image: {
+          src: "~/assets/images/cmp/banner.webp",
+          alt: "Customer Testimonial",
+        },
+      },
+      {
+        testimonial:
+          "The sports coverage is amazing! I never miss any games now, and the HD quality makes me feel like Im right there in the stadium.",
+        name: "Sarah Thompson",
+        job: "Sports Enthusiast",
+        image: {
+          src: "~/assets/images/cmp/banner.webp",
+          alt: "Sports Fan Testimonial",
+        },
+      },
+      {
+        testimonial:
+          "Customer support is exceptional. Any technical issues are resolved quickly, and the service keeps getting better with regular updates.",
+        name: "David Wilson",
+        job: "Long-term User",
+        image: {
+          src: "~/assets/images/cmp/banner.webp",
+          alt: "User Testimonial",
+        },
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    actions={[
+      {
+        variant: "primary",
+        text: "Start Your Free Trial",
+        href: "/pricing",
+      },
+    ]}
+    title="Ready to Transform Your Entertainment Experience?"
+    subtitle="Join thousands of satisfied users enjoying premium content with IPTV Smarters Pro. Start your journey today!"
+  />
+</Layout>

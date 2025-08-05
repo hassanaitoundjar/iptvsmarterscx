@@ -1,0 +1,124 @@
+---
+/**
+ * FeaturedSnippetBlock Component
+ * 
+ * A versatile component for formatting content to optimize for Google featured snippets.
+ * Supports multiple snippet types: definition, steps, list, table, and FAQ.
+ */
+
+export interface Props {
+  type: 'definition' | 'steps' | 'list' | 'table' | 'faq';
+  title?: string;
+  className?: string;
+}
+
+const {
+  type,
+  title,
+  className = '',
+} = Astro.props;
+
+const baseClasses = 'featured-snippet p-4 my-6 rounded-lg border border-gray-200 dark:border-gray-700';
+const typeClasses = {
+  definition: 'definition-block bg-blue-50 dark:bg-blue-900/20',
+  steps: 'steps-block bg-green-50 dark:bg-green-900/20',
+  list: 'list-block bg-amber-50 dark:bg-amber-900/20',
+  table: 'table-block bg-purple-50 dark:bg-purple-900/20',
+  faq: 'faq-block bg-red-50 dark:bg-red-900/20',
+};
+---
+
+<div class={`${baseClasses} ${typeClasses[type]} ${className}`}>
+  {title && (
+    <h3 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">
+      {title}
+    </h3>
+  )}
+  
+  {type === 'definition' && (
+    <div class="definition-content">
+      <slot />
+    </div>
+  )}
+  
+  {type === 'steps' && (
+    <ol class="steps-content list-decimal pl-5 space-y-2">
+      <slot />
+    </ol>
+  )}
+  
+  {type === 'list' && (
+    <ul class="list-content list-disc pl-5 space-y-2">
+      <slot />
+    </ul>
+  )}
+  
+  {type === 'table' && (
+    <div class="table-content overflow-x-auto">
+      <slot />
+    </div>
+  )}
+  
+  {type === 'faq' && (
+    <div class="faq-content space-y-4">
+      <slot />
+    </div>
+  )}
+</div>
+
+<style>
+  .featured-snippet {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Specific styling for different snippet types */
+  .definition-block :global(p) {
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+  
+  .steps-block :global(li) {
+    margin-bottom: 0.75rem;
+    padding-left: 0.5rem;
+  }
+  
+  .list-block :global(li) {
+    margin-bottom: 0.5rem;
+  }
+  
+  .table-block :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table-block :global(th),
+  .table-block :global(td) {
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+  }
+  
+  .table-block :global(th) {
+    background-color: rgba(0, 0, 0, 0.05);
+    font-weight: 600;
+  }
+  
+  .faq-block :global(h4) {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .faq-block :global(p) {
+    margin-left: 1rem;
+  }
+  
+  /* Dark mode adjustments */
+  :global(.dark) .table-block :global(th),
+  :global(.dark) .table-block :global(td) {
+    border-color: #374151;
+  }
+  
+  :global(.dark) .table-block :global(th) {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+</style>

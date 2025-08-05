@@ -1,0 +1,220 @@
+---
+import Features2 from "~/components/widgets/Features2.astro";
+import Features3 from "~/components/widgets/Features3.astro";
+import Hero from "~/components/widgets/Hero.astro";
+import Stats from "~/components/widgets/Stats.astro";
+import Steps2 from "~/components/widgets/Steps2.astro";
+import Layout from "~/layouts/PageLayout.astro";
+
+const metadata = {
+  title: "About IPTV Smarters Pro | Best IPTV Service & Providers",
+  description:
+    "Leading provider of IPTV Smarters Pro subscriptions with 15,000+ channels. Best IPTV service with Smart IPTV integration, IPTV Box support, and premium IPTV streams. Get your IPTV subscription today!",
+  canonical: "https://iptvsmartproviders.com/about",
+  openGraph: {
+    title: "About IPTV Smarters Pro | Best IPTV Service & Providers",
+    description:
+      "Discover premium IPTV Smarters Pro solutions with our reliable subscription service. Best IPTV provider with HD channels, VOD content, and expert support.",
+    image: "~/assets/images/cmp/banner.webp",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "iptv smarter pro",
+    "best iptv",
+    "iptv box",
+    "iptv subscription",
+    "iptv stream",
+    "smart iptv",
+    "iptv service",
+    "iptv providers",
+    "premium iptv",
+    "iptv company",
+  ],
+  alternates: {
+    canonical: "https://iptvsmartproviders.com/about",
+  },
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero Widget -->
+  <Hero
+    tagline="Premium IPTV Solutions"
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Premium Service Dashboard",
+    }}
+  >
+    <Fragment slot="title">
+      Experience Premium Entertainment with <br />
+      <span class="text-accent dark:text-white highlight"
+        >IPTV Smarters Pro</span
+      >
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Transform your entertainment experience with our premium IPTV Smarters Pro
+      subscription. Access over 10,000 live channels, extensive VOD content, and
+      cutting-edge streaming features. Enjoy seamless viewing across all your
+      devices with our reliable and high-quality IPTV Smarters service.
+    </Fragment>
+  </Hero>
+
+  <!-- Stats Widget -->
+  <Stats
+    title="Our Service in Numbers"
+    stats={[
+      { title: "Live Channels", amount: "10,000+" },
+      { title: "Active Subscribers", amount: "50,000+" },
+      { title: "VOD Content", amount: "15,000+" },
+      { title: "Service Uptime", amount: "99.9%" },
+    ]}
+  />
+
+  <!-- Features3 Widget -->
+  <Features3
+    title="IPTV Smarters Pro Features"
+    subtitle="Discover why thousands choose our IPTV Smarters subscription for their streaming needs. Experience premium entertainment with industry-leading features and reliability."
+    columns={3}
+    isBeforeContent={true}
+    items={[
+      {
+        title: "Multi-Device Support",
+        description:
+          "Stream IPTV Smarters Pro on any device - Smart TVs, smartphones, tablets, and more. Perfect synchronization across all your screens.",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "Premium Content Library",
+        description:
+          "Access exclusive premium channels, sports events, and international content with your IPTV Smarters subscription.",
+        icon: "tabler:video",
+      },
+      {
+        title: "HD & 4K Streaming",
+        description:
+          "Enjoy crystal-clear HD and 4K content streaming with IPTV Smarters Pro. Experience entertainment in stunning quality.",
+        icon: "tabler:brightness",
+      },
+    ]}
+  />
+
+  <!-- Features3 Widget -->
+  <Features3
+    columns={3}
+    isAfterContent={true}
+    items={[
+      {
+        title: "Easy Setup Process",
+        description:
+          "Get started with IPTV Smarters Pro in minutes. Simple installation and activation process for instant entertainment access.",
+        icon: "tabler:rocket",
+      },
+      {
+        title: "Regular Updates",
+        description:
+          "Continuous content updates and new features added to your IPTV Smarters subscription. Stay current with the latest entertainment.",
+        icon: "tabler:refresh",
+      },
+      {
+        title: "VOD Library",
+        description:
+          "Extensive video-on-demand library with latest movies and TV shows. New content added regularly to IPTV Smarters Pro.",
+        icon: "tabler:movie",
+      },
+      {
+        title: "Fast Servers",
+        description:
+          "High-speed streaming servers ensuring buffer-free experience with IPTV Smarters Pro subscription.",
+        icon: "tabler:server",
+      },
+      {
+        title: "24/7 Support",
+        description:
+          "Round-the-clock technical support for all IPTV Smarters users. Expert assistance whenever you need it.",
+        icon: "tabler:headset",
+      },
+      {
+        title: "EPG Integration",
+        description:
+          "Complete electronic program guide integration with IPTV Smarters Pro for enhanced viewing experience.",
+        icon: "tabler:calendar",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Features and Benefits",
+    }}
+  />
+
+  <!-- Steps2 Widget -->
+  <Steps2
+    title="Why Choose Us"
+    subtitle="Experience the difference with our premium IPTV Smarters Pro service. We prioritize quality, reliability, and customer satisfaction."
+    items={[
+      {
+        title: "Premium Quality Service",
+        description:
+          "Experience unmatched streaming quality with our IPTV Smarters Pro subscription. We maintain the highest standards in content delivery.",
+      },
+      {
+        title: "Reliable Support",
+        description:
+          "Get expert assistance for your IPTV Smarters subscription anytime. Our technical team ensures smooth streaming experience.",
+      },
+      {
+        title: "Customer Satisfaction",
+        description:
+          "Join thousands of satisfied IPTV Smarters Pro users worldwide. Experience entertainment like never before.",
+      },
+    ]}
+  />
+
+  <!-- Features2 Widget -->
+  <Features2
+    title="Global Coverage"
+    tagline="Available Worldwide"
+    columns={4}
+    items={[
+      {
+        title: "North America",
+        description: "Premium servers for US & Canada",
+      },
+      {
+        title: "Europe",
+        description: "High-speed EU server network",
+      },
+      {
+        title: "Asia Pacific",
+        description: "Dedicated APAC infrastructure",
+      },
+      {
+        title: "Global CDN",
+        description: "Worldwide content delivery",
+      },
+    ]}
+  />
+
+  <!-- Features2 Widget -->
+  <Features2
+    title="24/7 Support"
+    tagline="We're Here to Help"
+    columns={2}
+    items={[
+      {
+        title: "Live Technical Support",
+        description:
+          "Get instant help with IPTV Smarters Pro setup and streaming. Our expert team is available 24/7 via live chat.",
+        icon: "tabler:messages",
+      },
+      {
+        title: "Priority Assistance",
+        description:
+          "Premium support for all IPTV Smarters subscription queries. Fast response times and dedicated resolution team.",
+        icon: "tabler:headset",
+      },
+    ]}
+  />
+</Layout>

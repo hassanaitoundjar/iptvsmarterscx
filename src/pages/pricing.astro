@@ -1,0 +1,511 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import HeroText from "~/components/widgets/HeroText.astro";
+import Prices from "~/components/widgets/Pricing.astro";
+import FAQs from "~/components/widgets/FAQs.astro";
+import Steps from "~/components/widgets/Steps.astro";
+import Features3 from "~/components/widgets/Features3.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import SchemaOrg from "~/components/common/SchemaOrg.astro";
+import FAQsSchema from "~/components/widgets/FAQsSchema.astro";
+import { paymentLinks } from "~/config/pricing";
+
+const metadata = {
+  title:
+    "IPTV Smarters Pro Subscription Plans | Best IPTV Service & Providers 2025",
+  description:
+    "Choose the best IPTV Smarters Pro subscription plan. Premium IPTV packages with 15,000+ channels, IPTV Box support, and Smart IPTV integration. Best IPTV service with HD streams starting from $18.95/month.",
+  canonical: "https://iptvsmartproviders.com/pricing",
+  openGraph: {
+    title:
+      "IPTV Smarters Pro Subscription Plans | Best IPTV Service & Providers",
+    description:
+      "Find the perfect IPTV Smarters Pro subscription plan. Access 15,000+ channels with our premium IPTV service. Compatible with IPTV Box and Smart IPTV systems.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "iptv smarter pro",
+    "best iptv",
+    "iptv box",
+    "iptv subscription",
+    "iptv stream",
+    "smart iptv",
+    "iptv service",
+    "iptv providers",
+    "iptv packages",
+    "iptv pricing",
+    "iptv plans",
+    "iptv adult",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv adult movies",
+    "iptv adult shows",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "best iptv subscription 2025",
+    "cheap iptv subscription",
+    "iptv monthly plan",
+    "iptv annual subscription",
+    "iptv service cost",
+    "affordable iptv service",
+    "iptv subscription deals",
+    "premium iptv packages",
+    "iptv free trial",
+    "iptv subscription comparison",
+    "best value iptv",
+    "iptv price plans",
+    "iptv subscription prices",
+    "multi-device iptv subscription",
+    "iptv subscription with vod",
+    "4k iptv subscription",
+    "hd iptv packages",
+    "iptv with sports packages",
+    "iptv with movie packages",
+    "iptv payment options",
+    "iptv subscription renewal",
+    "iptv discount code",
+    "iptv subscription with epg",
+    "family iptv plan",
+    "iptv subscription no buffering",
+    "iptv money back guarantee",
+    "iptv subscription with catch-up tv",
+  ],
+};
+
+// const breadcrumbItems = [
+
+//   { text: 'Home', href: '/' },
+//   { text: 'Pricing', href: '/pricing' }
+// ];
+
+const faqItems = [
+  {
+    question: "What payment methods do you accept?",
+    answer:
+      "We accept credit cards, PayPal, and cryptocurrency for all IPTV Smarters Pro subscriptions.",
+  },
+  {
+    question: "Can I upgrade my plan later?",
+    answer:
+      "Yes, you can upgrade your IPTV Smarters Pro subscription at any time. The price difference will be prorated.",
+  },
+  {
+    question: "Is there a money-back guarantee?",
+    answer:
+      "Yes, we offer a 7-day money-back guarantee on all new IPTV Smarters Pro subscriptions.",
+  },
+  {
+    question: "Do you offer multi-device support?",
+    answer:
+      "Yes, our IPTV Smarters Pro service supports multiple devices depending on your subscription plan.",
+  },
+];
+---
+
+<Layout metadata={metadata}>
+  <SchemaOrg
+    type="product"
+    title={metadata.title}
+    description={metadata.description}
+    canonicalURL={metadata.canonical}
+    price={18.95}
+    currency="USD"
+  />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "IPTV Smarters Pro Subscription Plans",
+      "description": "Premium IPTV subscription plans with 15,000+ channels and VOD content",
+      "brand": {
+        "@type": "Brand",
+        "name": "IPTV Smarters Pro"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "offerCount": "3",
+        "lowPrice": "18.95",
+        "highPrice": "59.95",
+        "priceCurrency": "USD"
+      },
+      "review": {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "4.9",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "IPTV Customer"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "1250"
+      }
+    }
+  </script>
+
+  <!-- Breadcrumb Schema for Better Navigation Structure -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://iptvsmartproviders.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pricing",
+          "item": "https://iptvsmartproviders.com/pricing"
+        }
+      ]
+    }
+  </script>
+
+  <!-- HeroText Widget -->
+  <HeroText
+    tagline="IPTV Smarters Pro Plans"
+    title="Premium IPTV Smarters Pro Subscription Plans"
+    subtitle="Choose the perfect IPTV subscription package with 25,000+ channels and enjoy unlimited entertainment with our 99.9% uptime guarantee"
+  />
+
+  <!-- Pricing Widget -->
+  <Prices
+    title="IPTV Smarters Pro Packages"
+    subtitle="Select the perfect subscription plan and start streaming today - 5000+ satisfied customers this week!"
+    prices={[
+      {
+        title: "Monthly",
+        subtitle: "Perfect for trying our service",
+        price: paymentLinks.monthPrice,
+        period: "per month",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Get Started Now →",
+          href: paymentLinks.monthly,
+        },
+      },
+      {
+        title: "12 Months",
+        subtitle: "Best value - SAVE 74%",
+        price: paymentLinks.oneYearPrice,
+        period: "12 months (only $4.99/mo)",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Best Value - Get Now →",
+          href: paymentLinks.annual,
+        },
+        hasRibbon: true,
+        // ribbonTitle: 'popular',
+      },
+      {
+        title: "6 Months",
+        subtitle: "Most popular choice - SAVE 65%",
+        price: paymentLinks.sixMonthsPrice,
+        period: "6 months (only $6.66/mo)",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Most Popular - Get Now →",
+          href: paymentLinks.sixMonths,
+        },
+      },
+    ]}
+  />
+
+  <!-- Features3 Widget -->
+  <Features3
+    title="Why Choose IPTV Smarters Pro Subscription?"
+    subtitle="Premium features included in all subscription plans"
+    columns={2}
+    items={[
+      {
+        title: "Multi-device Compatibiliaty",
+        description:
+          "Watch on Smart TVs, phones, tablets, and more with IPTV Smarters Pro app.",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "High-Speed Servers",
+        description:
+          "Buffer-free streaming with our premium global server network.",
+        icon: "tabler:server",
+      },
+      {
+        title: "Secure Payment",
+        description:
+          "Protected payment processing for your IPTV Smarters subscription.",
+        icon: "tabler:shield-lock",
+      },
+      {
+        title: "Instant Activation",
+        description:
+          "Start streaming immediately after subscribing to IPTV Smarters Pro.",
+        icon: "tabler:rocket",
+      },
+      {
+        title: "Easy Upgrades",
+        description:
+          "Seamlessly upgrade your IPTV Smarters subscription plan anytime.",
+        icon: "tabler:chevrons-up",
+      },
+      {
+        title: "24/7 Support",
+        description:
+          "Round-the-clock technical assistance for all IPTV Smarters users.",
+        icon: "tabler:headset",
+      },
+    ]}
+    classes={{ container: "max-w-5xl" }}
+  />
+
+  <!-- Social Proof Section -->
+  <div class="py-12 bg-gray-50 dark:bg-slate-800">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-bold mb-4">Trusted by Thousands of Viewers</h2>
+        <div class="flex justify-center items-center space-x-1 mb-6">
+          <span class="text-yellow-500">★★★★★</span>
+          <span class="font-medium">4.9/5 from 1,250+ reviews</span>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">
+            "Best IPTV service I've ever used. No buffering and amazing channel
+            selection!"
+          </p>
+          <p class="font-bold">- Michael T.</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">
+            "The 12-month plan is incredible value. My whole family loves it."
+          </p>
+          <p class="font-bold">- Sarah K.</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">
+            "Customer support is fantastic. Any issues are resolved
+            immediately."
+          </p>
+          <p class="font-bold">- David M.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Steps Widget -->
+  <Steps
+    title="Get Started with IPTV Smarters Pro"
+    tagline="Simple Setup Process"
+    isReversed={true}
+    items={[
+      {
+        title: "Choose Your Plan",
+        icon: "tabler:number-1",
+      },
+      {
+        title: "Complete Purchase",
+        icon: "tabler:number-2",
+      },
+      {
+        title: "Receive Credentials",
+        icon: "tabler:number-3",
+      },
+      {
+        title: "Download IPTV Smarters Pro",
+        icon: "tabler:number-4",
+      },
+      {
+        title: "Enter Your Details",
+        icon: "tabler:number-5",
+      },
+      {
+        title: "Start Streaming",
+        icon: "tabler:number-6",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "IPTV Smarters Pro Setup Process",
+    }}
+  />
+
+  <!-- FAQs Widget -->
+  <FAQs
+    title="IPTV Smarters Pro FAQs"
+    subtitle="Find answers to common questions about our IPTV Smarters subscription services"
+    items={[
+      {
+        question: "What devices support IPTV Smarters Pro?",
+        answer:
+          "IPTV Smarters Pro works on Android, iOS, Smart TVs, Fire TV, and many other devices. Our app is compatible with most modern streaming devices.",
+      },
+      {
+        question: "Can I cancel my subscription anytime?",
+        answer:
+          "Yes, you can cancel your IPTV Smarters subscription at any time. There are no long-term contracts or hidden fees.",
+      },
+      {
+        question: "How many devices can I use simultaneously?",
+        answer:
+          "The number of simultaneous connections depends on your chosen plan - from 1 device with Basic to 4 devices with our Ultimate plan.",
+      },
+      {
+        question: "What payment methods do you accept?",
+        answer:
+          "We accept major credit cards, PayPal, and other secure payment methods for your IPTV Smarters Pro subscription.",
+      },
+      {
+        question: "Is there a guarantee on the service?",
+        answer:
+          "Yes, we offer a satisfaction guarantee on all IPTV Smarters Pro subscriptions, backed by our 24/7 technical support.",
+      },
+    ]}
+  />
+
+  <FAQsSchema title="Frequently Asked Questions" items={faqItems} />
+
+  <!-- Urgency Banner -->
+  <div class="py-8 bg-blue-600 text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-2xl font-bold mb-2">🔥 Limited Time Offer 🔥</h3>
+      <p class="text-xl mb-4">
+        Get 10% extra channels when you subscribe today!
+      </p>
+      <div class="flex justify-center space-x-4">
+        <div class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold">
+          Hours
+        </div>
+        <div class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold">
+          Minutes
+        </div>
+        <div class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold">
+          Seconds
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    title="Ready to start streaming?"
+    subtitle="Join 500+ new subscribers this week and get instant access to 25,000+ channels"
+    actions={[
+      {
+        variant: "primary",
+        text: "Get Started Now",
+        href: "#pricing",
+      },
+      {
+        variant: "secondary",
+        text: "Learn More",
+        href: "/about",
+      },
+    ]}
+  />
+</Layout>

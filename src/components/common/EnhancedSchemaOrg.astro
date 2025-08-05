@@ -1,0 +1,293 @@
+---
+interface Props {
+  type?: string;
+  title: string;
+  description: string;
+  image?: string;
+  publishedDate?: Date;
+  updatedDate?: Date;
+  canonicalURL?: string | URL;
+  price?: number;
+  currency?: string;
+  applicationCategory?: string;
+  operatingSystem?: string;
+  rating?: number;
+  reviewCount?: number;
+  features?: string[];
+  keywords?: string[];
+  contentRating?: string;
+  provider?: string;
+  availability?: string;
+  isPartOf?: string;
+  mainEntityOfPage?: boolean;
+  breadcrumbs?: Array<{ name: string; url: string }>;
+  faq?: Array<{ question: string; answer: string }>;
+}
+
+const {
+  type = "website",
+  title,
+  description,
+  image,
+  publishedDate,
+  updatedDate,
+  canonicalURL,
+  price,
+  currency,
+  applicationCategory,
+  operatingSystem,
+  rating,
+  reviewCount,
+  features = [],
+  keywords = [],
+  contentRating,
+  provider,
+  availability = "https://schema.org/InStock",
+  isPartOf,
+  mainEntityOfPage = true,
+  breadcrumbs = [],
+  faq = [],
+} = Astro.props;
+
+const getSchemaType = (type: string) => {
+  switch (type) {
+    case "product":
+      return "Product";
+    case "softwareApplication":
+      return "SoftwareApplication";
+    case "service":
+      return "Service";
+    case "article":
+      return "Article";
+    case "faq":
+      return "FAQPage";
+    default:
+      return "WebPage";
+  }
+};
+
+// Current date plus one year for price validity
+const priceValidUntil = new Date(
+  new Date().setFullYear(new Date().getFullYear() + 1)
+)
+  .toISOString()
+  .split("T")[0];
+
+// Base schema
+const schema = {
+  "@context": "https://schema.org",
+  "@type": getSchemaType(type),
+  name: title,
+  description: description,
+  ...(image && { image }),
+  ...(canonicalURL && { url: canonicalURL }),
+  ...(publishedDate && { datePublished: publishedDate }),
+  ...(updatedDate && { dateModified: updatedDate }),
+  ...(mainEntityOfPage &&
+    canonicalURL && {
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": canonicalURL,
+      },
+    }),
+  ...(keywords.length > 0 && { keywords: keywords.join(", ") }),
+
+  // Product-specific properties
+  ...(type === "product" && {
+    brand: {
+      "@type": "Brand",
+      name: provider || "IPTV Smarters Pro",
+    },
+    offers: {
+      "@type": "Offer",
+      price: price,
+      priceCurrency: currency,
+      availability: availability,
+      priceValidUntil: priceValidUntil,
+      ...(provider && {
+        seller: {
+          "@type": "Organization",
+          name: provider,
+        },
+      }),
+      url: canonicalURL,
+    },
+    ...(features.length > 0 && {
+      additionalProperty: features.map((feature) => ({
+        "@type": "PropertyValue",
+        name: "feature",
+        value: feature,
+      })),
+    }),
+    ...(contentRating && { contentRating: contentRating }),
+    ...(rating &&
+      reviewCount && {
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: rating,
+          reviewCount: reviewCount,
+          bestRating: "5",
+          worstRating: "1",
+        },
+      }),
+  }),
+
+  // Software application specific properties
+  ...(type === "softwareApplication" && {
+    applicationCategory: applicationCategory || "EntertainmentApplication",
+    operatingSystem: operatingSystem || "Android, iOS, Windows, macOS",
+    offers:
+      price !== undefined && currency
+        ? {
+            "@type": "Offer",
+            price: price,
+            priceCurrency: currency,
+            availability: availability,
+            priceValidUntil: priceValidUntil,
+            url: canonicalURL,
+          }
+        : undefined,
+    ...(rating &&
+      reviewCount && {
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: rating,
+          reviewCount: reviewCount,
+          bestRating: "5",
+          worstRating: "1",
+        },
+      }),
+  }),
+
+  // Service specific properties
+  ...(type === "service" && {
+    provider: {
+      "@type": "Organization",
+      name: provider || "IPTV Smarters Pro",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://iptvsmartproviders.com/logo.png",
+      },
+    },
+    offers:
+      price !== undefined && currency
+        ? {
+            "@type": "Offer",
+            price: price,
+            priceCurrency: currency,
+            availability: availability,
+            priceValidUntil: priceValidUntil,
+            url: canonicalURL,
+          }
+        : undefined,
+    ...(rating &&
+      reviewCount && {
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: rating,
+          reviewCount: reviewCount,
+          bestRating: "5",
+          worstRating: "1",
+        },
+      }),
+  }),
+
+  // Article specific properties
+  ...(type === "article" && {
+    author: {
+      "@type": "Organization",
+      name: provider || "IPTV Smarters Pro",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: provider || "IPTV Smarters Pro",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://iptvsmartproviders.com/logo.png",
+      },
+    },
+    ...(isPartOf && {
+      isPartOf: {
+        "@type": "WebSite",
+        name: isPartOf,
+        url: new URL("/", canonicalURL).toString(),
+      },
+    }),
+  }),
+
+  // Default publisher for all types
+  ...(type !== "article" &&
+    type !== "service" && {
+      publisher: {
+        "@type": "Organization",
+        name: provider || "IPTV Smarters Pro",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://iptvsmartproviders.com/logo.png",
+        },
+      },
+    }),
+};
+
+// Add breadcrumbs if provided
+const breadcrumbsSchema =
+  breadcrumbs.length > 0
+    ? {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: breadcrumbs.map((crumb, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: crumb.name,
+          item: crumb.url,
+        })),
+      }
+    : null;
+
+// Add FAQ if provided and type is not already FAQPage
+const faqSchema =
+  faq.length > 0 && type !== "faq"
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faq.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
+      }
+    : null;
+
+// If type is explicitly FAQPage, transform the main schema
+const mainSchema =
+  type === "faq"
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faq.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
+      }
+    : schema;
+
+// Prepare all schemas for output
+const schemas = [
+  mainSchema,
+  ...(breadcrumbsSchema ? [breadcrumbsSchema] : []),
+  ...(faqSchema && type !== "faq" ? [faqSchema] : []),
+];
+---
+
+{
+  schemas.map((schema) => (
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  ))
+}

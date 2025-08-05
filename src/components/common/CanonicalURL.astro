@@ -1,0 +1,22 @@
+---
+interface Props {
+  url?: string | URL;
+  paginated?: boolean;
+  currentPage?: number;
+}
+
+const { url, paginated = false, currentPage = 1 } = Astro.props;
+
+// If no URL is provided, use the current URL
+const canonicalURL = url 
+  ? (typeof url === 'string' ? new URL(url.startsWith('http') ? url : `https://iptvsmartproviders.com${url.startsWith('/') ? '' : '/'}${url}`) : url)
+  : new URL(Astro.url.pathname, Astro.site);
+
+// For paginated content, only the first page should have a canonical URL
+// All other pages should have a canonical URL pointing to the first page
+const finalCanonicalURL = paginated && currentPage > 1 
+  ? new URL(canonicalURL.pathname.replace(/\/page\/\d+/, ''), canonicalURL.origin)
+  : canonicalURL;
+---
+
+<link rel="canonical" href={finalCanonicalURL} />

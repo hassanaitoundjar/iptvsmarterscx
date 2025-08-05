@@ -1,0 +1,124 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import HeroText from "~/components/widgets/HeroText.astro";
+import ContactUs from "~/components/widgets/Contact.astro";
+import Features2 from "~/components/widgets/Features2.astro";
+
+const metadata = {
+  title: "Contact IPTV Smarters Pro Support | Best IPTV Service Assistance",
+  description:
+    "Need help with your IPTV Smarters Pro subscription? Contact our 24/7 support team for immediate assistance with IPTV Box setup, Smart IPTV integration, or streaming issues. Best IPTV service support available.",
+  canonical: "https://iptvsmartproviders.com/contact",
+  openGraph: {
+    title: "Contact IPTV Smarters Pro Support | Best IPTV Service Assistance",
+    description:
+      "Get instant support for your IPTV Smarters subscription. Our technical team is available 24/7 to help with any questions or concerns about your IPTV service.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "best iptv",
+    "iptv box support",
+    "iptv subscription help",
+    "iptv stream assistance",
+    "smart iptv support",
+    "iptv service support",
+    "iptv providers contact",
+    "premium iptv support",
+    "iptv technical help",
+  ],
+  alternates: {
+    canonical: "https://iptvsmartproviders.com/contact",
+  },
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- HeroText Widget -->
+  <HeroText
+    tagline="24/7 Support"
+    title="Contact IPTV Smarters Pro Support"
+    subtitle="Get instant assistance with your IPTV Smarters subscription"
+  />
+
+  <ContactUs
+    id="form"
+    title="How Can We Help You Today?"
+    subtitle="Our technical support team is available 24/7 to assist with your IPTV Smarters Pro subscription. For quick solutions, check our FAQ section first. For specific issues, fill out the form below for priority support."
+    inputs={[
+      {
+        type: "text",
+        name: "name",
+        label: "Full Name",
+        placeholder: "Enter your name",
+        // required: true
+      },
+      {
+        type: "email",
+        name: "email",
+        label: "Email Address",
+        placeholder: "Enter your email",
+        // required: true
+      },
+      {
+        type: "text",
+        name: "subscription",
+        label: "Subscription ID",
+        placeholder: "Your IPTV Smarters subscription ID (if applicable)",
+      },
+    ]}
+    textarea={{
+      label: "Details of Your Issue",
+      placeholder: "Please describe your question or issue in detail",
+      // required: true
+    }}
+    disclaimer={{
+      label:
+        "By submitting this form, you agree to our privacy policy and consent to our team contacting you about your IPTV Smarters Pro subscription.",
+    }}
+    description="Priority support guaranteed - We typically respond within 1 hour."
+  />
+
+  <!-- Features2 Widget -->
+  <Features2
+    title="IPTV Smarters Pro Support Channels"
+    subtitle="Multiple ways to get the help you need"
+    items={[
+      {
+        title: "Technical Support",
+        description:
+          "Get expert help with IPTV Smarters Pro setup, streaming issues, connection problems, or any technical difficulties with your service.",
+        icon: "tabler:tools",
+      },
+      {
+        title: "Account Support",
+        description:
+          "Assistance with subscription management, payments, plan upgrades, or any account-related queries for your IPTV Smarters service.",
+        icon: "tabler:user-circle",
+      },
+      {
+        title: "New Subscriptions",
+        description:
+          "Learn more about our IPTV Smarters Pro packages, features, and special offers. Get guidance on choosing the right plan for your needs.",
+        icon: "tabler:shopping-cart",
+      },
+      {
+        title: "24/7 Live Chat",
+        description: "Connect instantly with our support team",
+        icon: "tabler:messages",
+      },
+      {
+        title: "Priority Email",
+        description: "info@iptvsmartersproo.com",
+        icon: "tabler:mail",
+      },
+      {
+        title: "Technical Hotline",
+        description: "+1 (239) 341-1655",
+        icon: "tabler:headset",
+      },
+    ]}
+    classes={{ container: "max-w-5xl" }}
+  />
+</Layout>

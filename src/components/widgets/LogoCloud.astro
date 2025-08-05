@@ -1,0 +1,283 @@
+---
+// ~/components/widgets/LogoCloud.astro
+---
+
+<div class=" sm:py-8">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <h2 class="text-center text-4xl font-bold leading-8 text-gray-900 dark:text-white mb-2 ">Access Premium Content</h2>
+    <p class="text-center text-gray-600 dark:text-gray-300 mb-12">
+      Stream from the world's leading platforms and channels
+    </p>
+
+    <!-- Multiple tracks for different categories -->
+    <div class="space-y-16">
+      <!-- Streaming Platforms -->
+      <div class="logo-category">
+        <div class="logo-slide-track">
+         
+          <div class="logo-slide" aria-hidden="true">
+            <!-- Duplicate content for seamless loop -->
+            <div class="logo-wrapper"><span class="netflix-style">NETFLIX</span></div>
+            <div class="logo-wrapper"><span class="disney-style">DISNEY+</span></div>
+            <div class="logo-wrapper"><span class="hbo-style">HBO MAX</span></div>
+            <div class="logo-wrapper"><span class="hulu-style">hulu</span></div>
+            <div class="logo-wrapper"><span class="prime-style">PRIME</span></div>
+            <div class="logo-wrapper"><span class="paramount-style">PARAMOUNT+</span></div>
+            <div class="logo-wrapper"><span class="peacock-style">PEACOCK</span></div>
+            <div class="logo-wrapper"><span class="appletv-style">apple tv+</span></div>
+            <div class="logo-wrapper"><span class="cnn-style">CNN</span></div>
+            <div class="logo-wrapper"><span class="bbc-style">BBC</span></div>
+            <div class="logo-wrapper"><span class="fox-style">FOX NEWS</span></div>
+            <div class="logo-wrapper"><span class="msnbc-style">MSNBC</span></div>
+            <div class="logo-wrapper"><span class="sky-style">SKY NEWS</span></div>
+            <div class="logo-wrapper"><span class="aljazeera-style">AL JAZEERA</span></div>
+            <div class="logo-wrapper"><span class="reuters-style">REUTERS</span></div>
+            <div class="logo-wrapper"><span class="bloomberg-style">BLOOMBERG</span></div>
+            <div class="logo-wrapper"><span class="cnn-style">CNN</span></div>
+            <div class="logo-wrapper"><span class="bbc-style">BBC</span></div>
+            <div class="logo-wrapper"><span class="fox-style">FOX NEWS</span></div>
+            <div class="logo-wrapper"><span class="msnbc-style">MSNBC</span></div>
+            <div class="logo-wrapper"><span class="sky-style">SKY NEWS</span></div>
+            <div class="logo-wrapper"><span class="aljazeera-style">AL JAZEERA</span></div>
+            <div class="logo-wrapper"><span class="reuters-style">REUTERS</span></div>
+            <div class="logo-wrapper"><span class="bloomberg-style">BLOOMBERG</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .logo-category {
+    margin-bottom: 2rem;
+  }
+
+  .logo-slide-track {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .logo-slide {
+    display: flex;
+    animation: slide var(--slide-speed, 30s) linear infinite;
+    min-width: 100%;
+  }
+
+  .logo-wrapper {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2rem;
+    transition: transform 0.3s ease;
+  }
+
+  .logo-wrapper:hover {
+    transform: scale(1.1);
+  }
+
+  /* Streaming Platform Styles */
+  .netflix-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #e50914;
+  }
+  .disney-style {
+    font-family: 'Arial Black', sans-serif;
+    font-weight: 900;
+    color: #0063e5;
+  }
+  .hbo-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #5822b9;
+  }
+  .hulu-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #0a7841; /* Darkened from #1ce783 for better contrast */
+    text-transform: lowercase;
+  }
+  .prime-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #0066a1; /* Darkened from #00a8e1 for better contrast */
+  }
+  .paramount-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #0064ff;
+  }
+  .peacock-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #006b1b; /* Darkened from #00c731 for better contrast */
+  }
+  .appletv-style {
+    font-family: -apple-system, sans-serif;
+    font-weight: 700; /* Increased from 500 */
+    color: #666666; /* Darkened from #a1a1a1 for better contrast */
+  }
+
+  /* News Network Styles */
+  .cnn-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #cc0000;
+  }
+  .bbc-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #bb1919;
+  }
+  .fox-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #036;
+  }
+  .msnbc-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #004a7f;
+  }
+  .sky-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #0072c9;
+  }
+  .aljazeera-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #ffc600;
+  }
+  .reuters-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #ff8000;
+  }
+  .bloomberg-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #2800d7;
+  }
+
+  /* Sports Network Styles */
+  .espn-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #ff0000;
+  }
+  .skysports-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #0072c9;
+  }
+  .btsport-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #5014cc;
+  }
+  .nba-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #1d428a;
+  }
+  .nfl-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #013369;
+  }
+  .mlb-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #002d72;
+  }
+  .ufc-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #d20a0a;
+  }
+  .eurosport-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #2f3134;
+  }
+
+  /* Kids Channel Styles */
+  .nick-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #ff6600;
+  }
+  .cartoon-style {
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: #00a8e1;
+  }
+  .disney-channel-style {
+    font-family: 'Arial Black', sans-serif;
+    font-weight: 900;
+    color: #0063e5;
+  }
+  .pbs-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #00a0c6;
+  }
+  .nick-jr-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #ff6699;
+  }
+  .boomerang-style {
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #00a8e1;
+  }
+  .baby-style {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #ff69b4;
+  }
+
+  @keyframes slide {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  /* Pause animation on hover */
+  .logo-slide-track:hover .logo-slide {
+    animation-play-state: paused;
+  }
+
+  /* Dark mode adjustments */
+  :global(.dark) .logo-wrapper span {
+    filter: brightness(1.2);
+  }
+
+  /* Responsive text sizes */
+  .logo-wrapper span {
+    font-size: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .logo-wrapper span {
+      font-size: 1.75rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .logo-wrapper span {
+      font-size: 1.25rem;
+    }
+    .logo-wrapper {
+      padding: 0.75rem 1.5rem;
+    }
+  }
+</style>

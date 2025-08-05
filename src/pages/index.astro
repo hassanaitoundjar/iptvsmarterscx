@@ -1,0 +1,703 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import Hero from "~/components/widgets/Hero.astro";
+import Features from "~/components/widgets/Features.astro";
+import Steps from "~/components/widgets/Steps.astro";
+import Content from "~/components/widgets/Content.astro";
+import BlogLatestPosts from "~/components/widgets/BlogLatestPosts.astro";
+import FAQs from "~/components/widgets/FAQs.astro";
+import Prices from "~/components/widgets/Pricing.astro";
+import Stats from "~/components/widgets/Stats.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import LogoCloud from "~/components/widgets/LogoCloud.astro";
+import EnhancedSchemaOrg from "~/components/common/EnhancedSchemaOrg.astro";
+import ReviewSchema from "~/components/common/ReviewSchema.astro";
+import SeoMetadata from "~/components/common/SeoMetadata.astro";
+import { paymentLinks } from "~/config/pricing";
+
+const metadata = {
+  title:
+    "IPTV Smarters Pro: 25,000+ HD Channels | Best IPTV Service & Providers",
+  description:
+    "Experience premium streaming with IPTV Smarters Pro! 25,000+ live channels, 56,000+ movies & adult content in HD/4K quality. Best IPTV subscription with Smart IPTV, IPTV Box, and IPTV Stream support. Works on all devices with 99.9% uptime. Try FREE for 24 hours, then enjoy 50% off your first month. Private viewing guaranteed!",
+  canonical: "https://iptvsmartproviders.com",
+  image: {
+    src: "~/assets/images/cmp/banner.webp",
+    alt: "IPTV Smarters Pro Streaming Platform - Best IPTV Service",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "iptv smarter pro",
+    "best iptv",
+    "iptv box",
+    "iptv subscription",
+    "iptv stream",
+    "smart iptv",
+    "iptv service",
+    "iptv providers",
+    "premium iptv",
+    "iptv adult",
+    "HD channels",
+    "4K content",
+    "live sports",
+    "24/7 support",
+    "multi-device",
+    "high quality",
+    "best iptv service 2025",
+    "iptv free trial",
+    "iptv 15000 channels",
+    "iptv no buffering",
+    "iptv firestick",
+    "iptv android box",
+    "iptv smart tv",
+    "iptv adult",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv adult movies",
+    "iptv adult shows",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv for samsung tv",
+    "iptv for lg tv",
+    "iptv movies and series",
+    "iptv vod content",
+    "iptv sports channels",
+    "iptv premium channels",
+    "iptv epg guide",
+    "iptv catch up tv",
+    "iptv m3u playlist",
+    "iptv multi screen",
+    "iptv 4k streaming",
+    "iptv hd quality",
+    "iptv on demand",
+    "stable iptv service",
+    "reliable iptv provider",
+    "iptv 99.9% uptime",
+    "iptv with epg",
+    "iptv international channels",
+    "iptv ppv events",
+    "iptv live tv",
+    "iptv streaming service",
+    "iptv subscription packages",
+    "iptv for beginners",
+    "iptv vs cable tv",
+    "iptv customer support",
+    "iptv smarters pro app",
+    "iptv smarters pro download",
+    "iptv smarters pro login",
+    "iptv smarters pro setup",
+    "iptv smarters pro apk",
+    "iptv smarters pro firestick",
+    "iptv smarters pro android",
+    "iptv smarters pro ios",
+    "iptv smarters pro windows",
+    "iptv smarters pro mac",
+    "iptv smarters pro code",
+    "iptv smarters pro url",
+    "iptv smarters pro xtream codes",
+    "iptv smarters pro m3u",
+    "iptv smarters pro playlist",
+    "iptv smarters pro not working",
+    "iptv smarters pro buffering",
+    "iptv smarters pro alternative",
+    "iptv smarters pro vs tivimate",
+    "iptv smarters pro latest version",
+    "iptv smarters pro update",
+    "iptv smarters pro multi screen",
+    "iptv smarters pro epg",
+    "iptv smarters pro parental control",
+    "iptv smarters pro recording",
+    "iptv smarters pro catchup",
+    "iptv smarters pro subtitles",
+    "iptv smarters pro guide",
+    "iptv smarters pro tutorial",
+    "iptv smarters pro review 2025",
+  ],
+};
+
+const reviews = [
+  {
+    author: "John Smith",
+    rating: 5,
+    content: "Best IPTV service I've ever used. Great quality and support.",
+    date: "2025-01-01",
+  },
+  {
+    author: "Sarah Johnson",
+    rating: 5,
+    content: "Amazing channel selection and very stable streaming.",
+    date: "2025-01-05",
+  },
+];
+---
+
+<Layout metadata={metadata}>
+  <SeoMetadata
+    page="home"
+    customKeywords={metadata.keywords}
+    image={{
+      src: metadata.image.src,
+      alt: metadata.image.alt,
+    }}
+    cta="Start Free Trial"
+    urgency="Limited Time Offer! 24-Hour FREE Trial."
+    rating={4.9}
+    specialOffer="50% OFF First Month"
+  />
+
+  <EnhancedSchemaOrg
+    type="product"
+    title={metadata.title}
+    description={metadata.description}
+    image={metadata.image.src}
+    canonicalURL={metadata.canonical}
+    price={18.95}
+    currency="USD"
+    rating={4.8}
+    reviewCount={1250}
+    features={[
+      "15,000+ live TV channels",
+      "56,000+ movies and series",
+      "Premium sports and PPV events",
+      "Adult content with parental controls",
+      "Multi-device compatibility",
+      "Cloud DVR with time-shifting",
+      "4K and 8K streaming quality",
+    ]}
+    keywords={metadata.keywords}
+    provider="IPTV Smarters Pro"
+    contentRating="TV-MA"
+    breadcrumbs={[{ name: "Home", url: "https://iptvsmartproviders.com" }]}
+    faq={[
+      {
+        question: "What devices support IPTV Smarters Pro?",
+        answer:
+          "IPTV Smarters Pro works on virtually all streaming devices including Smart TVs, Android/iOS devices, Fire TV, Roku, Apple TV, and computers.",
+      },
+      {
+        question: "How many simultaneous streams are included?",
+        answer:
+          "Our standard subscription includes up to 5 simultaneous streams across different devices.",
+      },
+      {
+        question: "Is there a free trial available?",
+        answer:
+          "Yes, we offer a 24-hour free trial so you can test our service before subscribing.",
+      },
+    ]}
+  />
+
+  <ReviewSchema
+    productName="IPTV Smarters Pro Subscription"
+    reviews={reviews}
+    aggregateRating={{
+      ratingValue: 4.8,
+      reviewCount: 1250,
+    }}
+  />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "IPTV Smarters Pro | Best IPTV Providers",
+      "description": "Premium IPTV Subscription Service with 15,000+ channels",
+      "url": "https://iptvsmartproviders.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://iptvsmartproviders.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  </script>
+
+  <!-- Breadcrumb Schema for Better Navigation Structure -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://iptvsmartproviders.com"
+        }
+      ]
+    }
+  </script>
+
+  <!-- Video Schema for Tutorial Content -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "How to Set Up IPTV Smarters Pro on Any Device",
+      "description": "Step-by-step tutorial showing how to install and configure IPTV Smarters Pro on various devices including Smart TVs, Android boxes, and iOS devices.",
+      "thumbnailUrl": "https://iptvsmartproviders.com/assets/images/tutorial-thumbnail.jpg",
+      "uploadDate": "2025-05-30",
+      "duration": "PT5M32S",
+      "contentUrl": "https://iptvsmartproviders.com/videos/setup-tutorial.mp4",
+      "embedUrl": "https://iptvsmartproviders.com/embed/setup-tutorial"
+    }
+  </script>
+
+  <!-- FAQ Schema for Rich Results -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is IPTV Smarters Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IPTV Smarters Pro is a premium streaming service offering 15,000+ live channels, movies, TV shows, and sports in HD/4K quality. It's one of the best IPTV services compatible with Smart TVs, Android, iOS, and Firestick devices, providing smart IPTV functionality and IPTV box support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does IPTV Smarters Pro offer a free trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! IPTV Smarters Pro offers a 24-hour free trial so you can test our premium service before purchasing a subscription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What devices are compatible with IPTV Smarters Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IPTV Smarters Pro works on almost all devices including Android phones/tablets, iPhones/iPads, Android TV boxes, Amazon Firestick/Fire TV, Smart TVs, MAG devices, and computers via web browsers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many devices can I use with my IPTV Smarters Pro subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard subscription allows streaming on up to 2 devices simultaneously. We also offer plans for 4 or more devices if you need additional connections."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the uptime of IPTV Smarters Pro service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IPTV Smarters Pro maintains a 99.9% uptime guarantee with dedicated servers and 24/7 technical monitoring to ensure uninterrupted streaming."
+          }
+        }
+      ]
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "IPTV Smarters Pro Subscription | Best IPTV Service",
+      "description": "Complete IPTV subscription with 15,000+ channels including premium adult content with private viewing. Best IPTV providers with Smart IPTV, IPTV Box, and IPTV Stream support.",
+      "brand": {
+        "@type": "Brand",
+        "name": "IPTV Smarters Pro"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "USD",
+        "lowPrice": "18.95",
+        "highPrice": "59.95",
+        "offerCount": "3"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is IPTV Smarters Pro subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our IPTV Smarters Pro subscription includes access to 15,000+ live channels, 56,000+ movies and shows, EPG guide, catch-up TV, multi-screen support, and 24/7 customer support. We're among the best IPTV providers offering Smart IPTV, IPTV Box, and IPTV Stream support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What devices support IPTV Smarters Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IPTV Smarters Pro works on multiple devices including Android TV boxes, iOS devices, Smart TVs (Samsung, LG), Fire TV Stick, and more. Our IPTV subscription supports Smart IPTV functionality and IPTV Box compatibility. One subscription can be used on multiple devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's included in the IPTV Smarters subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our IPTV Smarters subscription includes access to 15,000+ live channels, 56,000+ movies and shows, EPG guide, catch-up TV, multi-screen support, and 24/7 customer support. As one of the best IPTV providers, we offer premium content with IPTV Stream technology."
+          }
+        }
+      ]
+    }
+  </script>
+
+  <!-- Hero Widget -->
+  <Hero
+    actions={[
+      {
+        variant: "primary",
+        text: "Download App",
+        href: "https://iptvsmartproviders.com/download",
+        icon: "tabler:download",
+      },
+      { text: "Subscription", href: "#pricing" },
+    ]}
+  >
+    <Fragment slot="title">
+      Premium <span class="text-accent dark:text-white highlight"
+        >IPTV Streaming</span
+      > Service | IPTV Smarters Pro 15,000+ Channels
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Experience premium entertainment with IPTV Smarters Pro. Access 15,000+
+      live channels, movies, and shows. Enjoy high-quality streaming with 24/7
+      support and guaranteed uptime. Compatible with all your devices.
+    </Fragment>
+  </Hero>
+  <!-- <BlackFridayPopup /> -->
+
+  <!-- Add LogoCloud Widget here, right after Hero -->
+  <LogoCloud />
+  <!-- <MovieSeriesSlider /> -->
+
+  <!-- Features Widget -->
+  <Features
+    id="features"
+    tagline="Premium Features"
+    title="Why Choose IPTV Smarters Pro for Premium Streaming?"
+    subtitle="Experience the best in IPTV streaming with our feature-rich platform including adult content and premium packages."
+    items={[
+      {
+        title: "Extensive IPTV Channel Library (15,000+)",
+        description:
+          "15,000+ live channels from around the world, including sports, entertainment, news, and premium content.",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "Multi-Device IPTV Streaming Support",
+        description:
+          "Watch on Smart TVs, smartphones, tablets, and streaming devices. IPTV Smarters Pro works everywhere.",
+        icon: "tabler:devices",
+      },
+      {
+        title: "HD & 4K Quality Streaming",
+        description:
+          "Crystal-clear streaming quality with support for HD and 4K content. No buffering or interruptions.",
+        icon: "tabler:eye",
+      },
+      {
+        title: "24/7 Customer Support",
+        description:
+          "Professional support team available round-the-clock to assist you with any technical issues.",
+        icon: "tabler:headset",
+      },
+      {
+        title: "Regular Content Updates",
+        description:
+          "Constant updates to channel list and VOD content. New movies and shows added weekly.",
+        icon: "tabler:refresh",
+      },
+      {
+        title: "Discreet Adult Content Access",
+        description:
+          "Private, PIN-protected access to premium adult channels and content with discrete billing.",
+        icon: "tabler:shield",
+      },
+    ]}
+  />
+
+  <!-- Content Widget -->
+  <Content
+    isReversed
+    tagline="Premium Experience"
+    title="Enhanced IPTV Streaming & Adult Content"
+    items={[
+      {
+        title: "Advanced EPG Integration",
+        description:
+          "Access detailed program guides and schedule information for all channels.",
+      },
+      {
+        title: "Catch-up TV Feature",
+        description:
+          "Never miss your favorite shows with our 7-day catch-up TV functionality.",
+      },
+      {
+        title: "Multi-screen Support",
+        description:
+          "Watch different channels simultaneously on multiple devices with a single subscription.",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/iptv/web-browser.png",
+      alt: "IPTV Smarters Pro Setup Guide on Smart TV",
+    }}
+  >
+    <Fragment slot="content">
+      <h3
+        class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2"
+      >
+        Ultimate IPTV Entertainment with Premium & Adult Channels
+      </h3>
+      Get access to premium content, adult channels, and advanced features with IPTV
+      Smarters Pro
+    </Fragment>
+  </Content>
+
+  <!-- Steps Widget -->
+  <Steps
+    title="Set Up IPTV Smarters Pro on Any Device in Minutes"
+    items={[
+      {
+        title: 'Step 1: <span class="font-medium">Choose Your Plan</span>',
+        description:
+          "Select from our flexible subscription plans tailored to your viewing needs. Whether monthly, half-yearly, or annual, we have the perfect package for you.",
+        icon: "tabler:package",
+      },
+      {
+        title: 'Step 2: <span class="font-medium">Download the App</span>',
+        description:
+          "Get the IPTV Smarters Pro app on your preferred device. Available for Android, iOS, Smart TV, and more.",
+        icon: "tabler:download",
+      },
+      {
+        title: 'Step 3: <span class="font-medium">Activate Your Service</span>',
+        description:
+          "Enter your subscription credentials and start streaming instantly. Our setup guide makes it easy to get started.",
+        icon: "tabler:player-play",
+      },
+      {
+        title: "Ready to Stream!",
+        icon: "tabler:check",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/gg.png",
+      alt: "IPTV Smarters Pro Setup Guide on Smart TV",
+    }}
+  />
+
+  <!-- Pricing Section -->
+  <Prices
+    id="pricing"
+    title="IPTV Smarters Pro Subscription Plans - Including Adult Content"
+    subtitle="Choose the perfect plan for your entertainment needs with full access to premium and adult channels"
+    prices={[
+      {
+        title: "Monthly",
+        subtitle: "Perfect for trying our service",
+        price: paymentLinks.monthPrice,
+        period: "per month",
+        items: [
+          {
+            description: "15,000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          // text: 'Pay with PayPal',
+          href: paymentLinks.monthly,
+        },
+      },
+      {
+        title: "12 Months",
+        subtitle: "Best value for money",
+        price: paymentLinks.oneYearPrice,
+        period: "12 months",
+        items: [
+          {
+            description: "15,000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          href: paymentLinks.annual,
+        },
+        hasRibbon: true,
+        // ribbonTitle: 'popular',
+      },
+      {
+        title: "6 Months",
+        subtitle: "Most popular choice",
+        price: paymentLinks.sixMonthsPrice,
+        period: "6 months",
+        items: [
+          {
+            description: "15,000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          href: paymentLinks.sixMonths,
+        },
+      },
+    ]}
+  />
+
+  <!-- Blog Latest Posts -->
+  <BlogLatestPosts
+    title="Latest IPTV Guides & Channel Updates"
+    information={`Stay updated with the latest news, channel additions, and helpful guides about IPTV Smarters Pro.
+                  Learn how to make the most of your subscription and discover new features.`}
+  />
+
+  <!-- FAQs Widget -->
+  <FAQs
+    title="IPTV Streaming FAQs - Setup, Channels & Content"
+    subtitle="Learn more about IPTV Smarters Pro subscription service including adult content and how it can transform your entertainment experience."
+    highlight="FAQs"
+    items={[
+      {
+        question: "What is IPTV Smarters Pro?",
+        answer:
+          "IPTV Smarters Pro is a premium streaming application that allows you to watch live TV channels, movies, and series from around the world. It offers high-quality content with reliable streaming service.",
+      },
+      {
+        question: "Which devices are supported?",
+        answer:
+          "IPTV Smarters Pro works on multiple devices including Android TV boxes, smartphones, tablets, Smart TVs, and Fire TV Stick. You can enjoy your favorite content on any screen.",
+      },
+      {
+        question: "How do I set up IPTV Smarters Pro?",
+        answer:
+          "Setup is simple. After subscription, you'll receive login credentials. Download the IPTV Smarters Pro app on your device, enter your credentials, and start streaming immediately.",
+      },
+      {
+        question: "Is there a money-back guarantee?",
+        answer:
+          "Yes, we offer a satisfaction guarantee. If you're not happy with our service within the first 24 hours, we'll provide a full refund.",
+      },
+    ]}
+  />
+
+  <!-- Stats Widget -->
+  <Stats
+    stats={[
+      { title: "Active Users", amount: "50K+" },
+      { title: "Live Channels", amount: "15,000+" },
+      { title: "VOD Content", amount: "56,000+" },
+      { title: "Server Uptime", amount: "99.9%" },
+    ]}
+  />
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    actions={[
+      {
+        variant: "primary",
+        text: "Start Streaming Now",
+        href: "#pricing",
+        icon: "tabler:player-play",
+      },
+    ]}
+  >
+    <Fragment slot="title">
+      Get IPTV Smarters Pro Premium&nbsp;+&nbsp;<br
+        class="block sm:hidden"
+      /><span class="sm:whitespace-nowrap">Adult Content Access</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Start watching your favorite channels and adult content today with our
+      reliable IPTV service. <br class="hidden md:inline" />
+      24/7 support, HD/4K quality, and satisfaction guaranteed!
+    </Fragment>
+  </CallToAction>
+</Layout>

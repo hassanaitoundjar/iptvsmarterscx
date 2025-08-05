@@ -1,0 +1,37 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  publishDate: string;
+  modifiedDate?: string;
+  author: string;
+  image?: string;
+}
+
+const { title, description, publishDate, modifiedDate, author, image } =
+  Astro.props;
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: title,
+  description: description,
+  author: {
+    "@type": "Person",
+    name: author,
+  },
+  datePublished: publishDate,
+  dateModified: modifiedDate || publishDate,
+  image: image,
+  publisher: {
+    "@type": "Organization",
+    name: "IPTV Smarters Pro",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://iptvsmartproviders.com/logo.png",
+    },
+  },
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />

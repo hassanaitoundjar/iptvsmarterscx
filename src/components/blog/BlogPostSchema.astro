@@ -1,0 +1,55 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  publishDate: string;
+  author: string;
+  image?: string;
+  category: string;
+  tags: string[];
+  wordCount: number;
+}
+
+const {
+  title,
+  description,
+  publishDate,
+  author,
+  image,
+  category,
+  tags,
+  wordCount,
+} = Astro.props;
+
+const blogPostSchema = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: title,
+  description: description,
+  image: image,
+  articleBody: description,
+  wordCount: wordCount,
+  author: {
+    "@type": "Person",
+    name: author,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "IPTV Smarters Pro",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://iptvsmartproviders.com/logo.png",
+    },
+  },
+  datePublished: publishDate,
+  dateModified: publishDate,
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": Astro.url,
+  },
+  keywords: tags.join(", "),
+  articleSection: category,
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(blogPostSchema)} />

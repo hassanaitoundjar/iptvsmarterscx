@@ -1,0 +1,59 @@
+---
+interface BreadcrumbItem {
+  text: string;
+  href: string;
+  isCurrentPage?: boolean;
+}
+
+interface Props {
+  items: BreadcrumbItem[];
+  className?: string;
+  includeSchema?: boolean;
+}
+
+const { items, className = '', includeSchema = true } = Astro.props;
+const websiteUrl = 'https://iptvsmartproviders.com';
+
+// Generate schema.org JSON-LD for breadcrumbs
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  'itemListElement': items.map((item, index) => ({
+    '@type': 'ListItem',
+    'position': index + 1,
+    'item': {
+      '@id': item.href.startsWith('http') ? item.href : `${websiteUrl}${item.href}`,
+      'name': item.text
+    }
+  }))
+};
+---
+
+<nav aria-label="Breadcrumb" class={`text-sm ${className}`}>
+  <ol class="flex flex-wrap items-center space-x-1 md:space-x-2">
+    {items.map((item, index) => (
+      <li class="flex items-center">
+        {index > 0 && (
+          <span class="mx-1 md:mx-2 text-gray-500 dark:text-gray-400">/</span>
+        )}
+        
+        {item.isCurrentPage ? (
+          <span class="text-red-600 font-medium" aria-current="page">
+            {item.text}
+          </span>
+        ) : (
+          <a 
+            href={item.href} 
+            class="text-gray-600 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-500 transition-colors"
+          >
+            {item.text}
+          </a>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>
+
+{includeSchema && (
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+)}

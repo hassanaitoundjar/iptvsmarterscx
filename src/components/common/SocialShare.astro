@@ -1,0 +1,186 @@
+---
+import { Icon } from 'astro-icon/components';
+
+export interface Props {
+  text: string;
+  url: string | URL;
+  image?: string; // Optional image URL for Pinterest
+  class?: string;
+  showLabel?: boolean;
+  theme?: 'light' | 'dark' | 'auto';
+}
+
+const { 
+  text, 
+  url, 
+  image,
+  class: className = 'inline-block', 
+  showLabel = true,
+  theme = 'auto'
+} = Astro.props;
+
+// Determine base colors based on theme
+const getColors = () => {
+  switch(theme) {
+    case 'light':
+      return {
+        icon: 'text-gray-600 hover:text-gray-900',
+        label: 'text-gray-700'
+      };
+    case 'dark':
+      return {
+        icon: 'text-gray-400 hover:text-white',
+        label: 'text-gray-300'
+      };
+    default: // auto - uses CSS dark mode detection
+      return {
+        icon: 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white',
+        label: 'text-gray-700 dark:text-gray-300'
+      };
+  }
+};
+
+const colors = getColors();
+---
+
+<div class={className}>
+  {showLabel && <span class={`align-super font-bold ${colors.label}`}>Share:</span>}
+  
+  <!-- Twitter/X -->
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110"
+    title="Twitter Share"
+    data-aw-social-share="twitter"
+    data-aw-url={url}
+    data-aw-text={text}
+    aria-label="Share on Twitter"
+  >
+    <Icon name="tabler:brand-x" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+  
+  <!-- Facebook -->
+  <button 
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110" 
+    title="Facebook Share" 
+    data-aw-social-share="facebook" 
+    data-aw-url={url}
+    aria-label="Share on Facebook"
+  >
+    <Icon name="tabler:brand-facebook" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+  
+  <!-- LinkedIn -->
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110"
+    title="LinkedIn Share"
+    data-aw-social-share="linkedin"
+    data-aw-url={url}
+    data-aw-text={text}
+    aria-label="Share on LinkedIn"
+  >
+    <Icon name="tabler:brand-linkedin" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+  
+  <!-- Pinterest (with image support) -->
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110"
+    title="Pinterest Share"
+    data-aw-social-share="pinterest"
+    data-aw-url={url}
+    data-aw-text={text}
+    data-aw-image={image}
+    aria-label="Share on Pinterest"
+  >
+    <Icon name="tabler:brand-pinterest" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+  
+  <!-- Reddit -->
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110"
+    title="Reddit Share"
+    data-aw-social-share="reddit"
+    data-aw-url={url}
+    data-aw-text={text}
+    aria-label="Share on Reddit"
+  >
+    <Icon name="tabler:brand-reddit" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+  
+  <!-- WhatsApp -->
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110"
+    title="WhatsApp Share"
+    data-aw-social-share="whatsapp"
+    data-aw-url={url}
+    data-aw-text={text}
+    aria-label="Share on WhatsApp"
+  >
+    <Icon name="tabler:brand-whatsapp" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+  
+  <!-- Email -->
+  <button
+    class="ml-2 rtl:ml-0 rtl:mr-2 transition-transform hover:scale-110"
+    title="Email Share"
+    data-aw-social-share="mail"
+    data-aw-url={url}
+    data-aw-text={text}
+    aria-label="Share via Email"
+  >
+    <Icon name="tabler:mail" class={`w-6 h-6 ${colors.icon}`} />
+  </button>
+</div>
+
+<script>
+  // Social share functionality
+  const handleSocialShare = () => {
+    const socialLinks = document.querySelectorAll('[data-aw-social-share]');
+    
+    socialLinks.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        
+        const network = link.getAttribute('data-aw-social-share');
+        const url = encodeURIComponent(link.getAttribute('data-aw-url') || '');
+        const text = encodeURIComponent(link.getAttribute('data-aw-text') || '');
+        const image = encodeURIComponent(link.getAttribute('data-aw-image') || '');
+        
+        let shareUrl = '';
+        
+        switch (network) {
+          case 'facebook':
+            shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+            break;
+          case 'twitter':
+            shareUrl = `https://twitter.com/intent/tweet?url=${url}&text=${text}`;
+            break;
+          case 'linkedin':
+            shareUrl = `https://www.linkedin.com/shareArticle?mini=true&url=${url}&title=${text}`;
+            break;
+          case 'pinterest':
+            shareUrl = `https://pinterest.com/pin/create/button/?url=${url}&description=${text}&media=${image}`;
+            break;
+          case 'reddit':
+            shareUrl = `https://www.reddit.com/submit?url=${url}&title=${text}`;
+            break;
+          case 'whatsapp':
+            shareUrl = `https://api.whatsapp.com/send?text=${text}%20${url}`;
+            break;
+          case 'mail':
+            shareUrl = `mailto:?subject=${text}&body=${url}`;
+            break;
+        }
+        
+        if (shareUrl) {
+          window.open(shareUrl, '_blank', 'noopener,noreferrer');
+        }
+      });
+    });
+  };
+  
+  // Initialize on page load
+  document.addEventListener('DOMContentLoaded', handleSocialShare);
+  
+  // Re-initialize on view transitions (if supported)
+  document.addEventListener('astro:page-load', handleSocialShare);
+</script>

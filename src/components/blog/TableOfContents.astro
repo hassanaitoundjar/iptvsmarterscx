@@ -1,0 +1,131 @@
+---
+/**
+ * TableOfContents Component
+ * 
+ * Generates a dynamic table of contents for blog posts based on heading elements.
+ * Improves content structure, user experience, and SEO through better content organization.
+ */
+
+export interface Props {
+  title?: string;
+  minLevel?: number;
+  maxLevel?: number;
+  className?: string;
+  headingSelector?: string;
+}
+
+const { 
+  title = "Table of Contents",
+  minLevel = 2,
+  maxLevel = 3,
+  className = "my-8 p-5 bg-gray-50 dark:bg-gray-800 rounded-lg",
+  headingSelector = ".blog-content h2, .blog-content h3"
+} = Astro.props;
+---
+
+<div class={className}>
+  <h2 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">{title}</h2>
+  <div class="toc-container">
+    <nav class="toc-nav">
+      <ul class="space-y-1 text-sm"></ul>
+    </nav>
+  </div>
+</div>
+
+<script define:vars={{ minLevel, maxLevel, headingSelector }}>
+  // Function to generate a slug from heading text
+  function slugify(text) {
+    return text
+      .toString()
+      .toLowerCase()
+      .replace(/\s+/g, '-')
+      .replace(/[^\w-]+/g, '')
+      .replace(/--+/g, '-')
+      .replace(/^-+/, '')
+      .replace(/-+$/, '');
+  }
+
+  // Function to build the table of contents
+  function buildTableOfContents() {
+    const headings = document.querySelectorAll(headingSelector);
+    const tocList = document.querySelector('.toc-nav ul');
+    
+    if (!tocList || headings.length === 0) return;
+    
+    // Clear existing TOC
+    tocList.innerHTML = '';
+    
+    // Process headings and build TOC
+    headings.forEach(heading => {
+      // Get heading level (h2 = 2, h3 = 3, etc.)
+      const level = parseInt(heading.tagName.substring(1));
+      
+      // Skip headings outside our range
+      if (level < minLevel || level > maxLevel) return;
+      
+      // Create ID for the heading if it doesn't have one
+      if (!heading.id) {
+        heading.id = slugify(heading.textContent);
+      }
+      
+      // Create TOC item
+      const listItem = document.createElement('li');
+      listItem.className = `ml-${(level - minLevel) * 4} ${level > minLevel ? 'mt-2' : ''}`;
+      
+      const link = document.createElement('a');
+      link.href = `#${heading.id}`;
+      link.className = 'text-primary-600 dark:text-primary-400 hover:underline flex items-center';
+      link.textContent = heading.textContent;
+      
+      // Add click event to smoothly scroll
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = link.getAttribute('href').substring(1);
+        const targetElement = document.getElementById(targetId);
+        
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 100, // Offset for fixed headers
+            behavior: 'smooth'
+          });
+          
+          // Update URL hash without jumping
+          history.pushState(null, null, `#${targetId}`);
+        }
+      });
+      
+      listItem.appendChild(link);
+      tocList.appendChild(listItem);
+    });
+    
+    // Hide TOC if no items
+    const tocContainer = document.querySelector('.toc-container');
+    if (tocContainer) {
+      tocContainer.style.display = tocList.children.length ? 'block' : 'none';
+    }
+  }
+
+  // Build TOC on page load
+  document.addEventListener('DOMContentLoaded', buildTableOfContents);
+  
+  // Rebuild on Astro page transitions
+  document.addEventListener('astro:page-load', buildTableOfContents);
+</script>
+
+<style>
+  .toc-nav a {
+    display: inline-block;
+    padding: 0.25rem 0;
+    transition: color 0.2s ease;
+  }
+  
+  .toc-nav a:hover {
+    color: var(--color-primary-600);
+  }
+  
+  /* Active state styling */
+  .toc-nav a.active {
+    font-weight: 600;
+    color: var(--color-primary-600);
+  }
+</style>

@@ -1,0 +1,63 @@
+---
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "IPTV Smarters Pro",
+  url: "https://iptvsmartproviders.com",
+  logo: "https://iptvsmartproviders.com/logo.png",
+  description: "Premium IPTV Subscription Service Provider",
+  sameAs: [
+    "https://facebook.com/iptvsmarters",
+    "https://twitter.com/iptvsmarters",
+    "https://instagram.com/iptvsmarters",
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+1-XXX-XXX-XXXX",
+    contactType: "customer service",
+    availableLanguage: ["English"],
+  },
+};
+
+// Add WebSite schema for better search appearance
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "IPTV Smarters Pro",
+  url: "https://iptvsmartproviders.com",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate:
+        "https://iptvsmartproviders.com/search?q={search_term_string}",
+    },
+    "query-input": "required name=search_term_string",
+  },
+};
+
+// Add BreadcrumbList schema for better navigation display in search results
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: "https://iptvsmartproviders.com",
+    },
+    // Additional breadcrumb items will be added dynamically based on the page
+  ],
+};
+---
+
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify(organizationSchema)}
+/>
+<script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify(breadcrumbSchema)}
+/>

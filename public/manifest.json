@@ -1,0 +1,21 @@
+{
+  "name": "IPTV Smart Providers",
+  "short_name": "IPTV Smart",
+  "description": "Premium IPTV services with live TV, VOD, and series streaming",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#E50914",
+  "icons": [
+    {
+      "src": "/assets/favicons/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicons/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+---
+import { Icon } from "astro-icon/components";
+import { paymentLinks } from "~/config/pricing";
+---
+
+<div
+  id="payment-popup"
+  class="fixed inset-0 z-50 hidden items-center justify-center bg-black bg-opacity-50"
+>
+  <div
+    class="relative max-w-md w-full bg-white dark:bg-slate-900 rounded-lg shadow-xl p-6 mx-4"
+  >
+    <button
+      id="close-popup"
+      class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
+    >
+      <Icon name="tabler:x" class="w-6 h-6" />
+    </button>
+
+    <div class="text-center mb-6">
+      <h3 class="text-2xl font-bold mb-2">PayPal Payment</h3>
+      <p class="text-gray-600 dark:text-gray-300">
+        Send payment to our PayPal account<span class="font-bold text-blue-600">
+          without NOT
+        </span>
+      </p>
+    </div>
+
+    <div
+      class="border border-gray-200 dark:border-gray-700 rounded-lg p-5 bg-blue-50 dark:bg-blue-900/20"
+    >
+      <div class="flex items-center justify-center mb-4">
+        <Icon name="tabler:brand-paypal" class="w-8 h-8 text-blue-600 mr-2" />
+        <span class="text-xl font-bold">PayPal.me</span>
+      </div>
+
+      <div class="text-center mb-4">
+        <p class="text-lg mb-2">
+          Send payment of <span id="payment-amount" class="font-bold"
+            >$0.00</span
+          > to:
+        </p>
+      </div>
+
+      <div class="flex justify-center">
+        <a
+          id="paypal-link"
+          href={paymentLinks.paypalMe}
+          target="_blank"
+          class="inline-flex items-center justify-center px-6 py-3 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-blue-600 hover:bg-blue-700"
+        >
+          Pay Now
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script
+  define:vars={{
+    monthPrice: paymentLinks.monthPrice,
+    sixMonthsPrice: paymentLinks.sixMonthsPrice,
+    oneYearPrice: paymentLinks.oneYearPrice,
+  }}
+>
+  // Make sure all elements exist before using them
+  document.addEventListener("DOMContentLoaded", () => {
+    const paymentButtons = document.querySelectorAll('a[href*="shoppy.gg"]');
+    const popup = document.getElementById("payment-popup");
+    const closeButton = document.getElementById("close-popup");
+    const paymentAmount = document.getElementById("payment-amount");
+    const paypalLink = document.getElementById("paypal-link");
+
+    // Price mapping from button index to price
+    const prices = [monthPrice, oneYearPrice, sixMonthsPrice];
+
+    if (!popup || !closeButton || !paymentAmount || !paypalLink) return;
+
+    // Add click event listeners to all payment buttons
+    paymentButtons.forEach((button, index) => {
+      button.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        // Set the correct price in the popup
+        if (paymentAmount) {
+          paymentAmount.textContent = `$${prices[index]}`;
+        }
+
+        // Show popup
+        popup.classList.remove("hidden");
+        popup.classList.add("flex");
+      });
+    });
+
+    // Close popup when clicking the close button
+    closeButton.addEventListener("click", () => {
+      popup.classList.add("hidden");
+      popup.classList.remove("flex");
+    });
+
+    // Close popup when clicking outside the popup content
+    popup.addEventListener("click", (e) => {
+      if (e.target === popup) {
+        popup.classList.add("hidden");
+        popup.classList.remove("flex");
+      }
+    });
+  });
+</script>

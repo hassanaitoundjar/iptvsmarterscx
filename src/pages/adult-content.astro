@@ -1,0 +1,505 @@
+---
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import Content from "~/components/widgets/Content.astro";
+import Features2 from "~/components/widgets/Features2.astro";
+import Hero from "~/components/widgets/Hero.astro";
+import FAQs from "~/components/widgets/FAQs.astro";
+import Layout from "~/layouts/PageLayout.astro";
+import SchemaOrg from "~/components/common/SchemaOrg.astro";
+import ReviewSchema from "~/components/common/ReviewSchema.astro";
+import SeoMetadata from "~/components/common/SeoMetadata.astro";
+import { paymentLinks } from "~/config/pricing";
+import Prices from "~/components/widgets/Pricing.astro";
+
+const metadata = {
+  title: "Premium Adult IPTV Channels & Content | Best IPTV Service",
+  description:
+    "Access 1000+ adult IPTV channels in HD quality with IPTV Smarters Pro. Best IPTV service for adult content with Smart IPTV integration, discrete billing & PIN protection. Premium adult content available with complete privacy.",
+  canonical: "https://iptvsmartproviders.com/adult-content",
+  image: {
+    src: "~/assets/images/cmp/banner.webp",
+    alt: "Adult Content IPTV Streaming - Best IPTV Service",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "best iptv",
+    "iptv adult",
+    "adult iptv subscription",
+    "adult channels",
+    "iptv adult content",
+    "xxx iptv",
+    "adult streaming",
+    "private iptv channels",
+    "adult entertainment iptv",
+    "premium adult content",
+    "smart iptv",
+    "iptv adult",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv adult movies",
+    "iptv adult shows",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv service",
+    "iptv providers",
+    "adult iptv service providers",
+    "best adult iptv 2025",
+    "adult content streaming",
+    "xxx channels iptv",
+    "adult iptv subscription",
+    "adult vod content",
+    "secure adult iptv",
+    "private adult streaming",
+    "adult iptv box",
+    "adult iptv firestick",
+    "discreet adult iptv",
+    "adult iptv reviews",
+    "18+ iptv service",
+    "adult entertainment streaming",
+    "adult iptv trial",
+    "hd adult iptv",
+    "4k adult content",
+    "adult iptv app",
+    "password protected adult channels",
+    "adult iptv m3u",
+    "adult iptv smarters pro",
+    "uncensored iptv channels",
+    "adult iptv buffering free",
+    "reliable adult iptv",
+    "premium xxx iptv",
+  ],
+};
+
+const reviews = [
+  {
+    author: "Anonymous User",
+    rating: 5,
+    content: "Excellent adult content selection with great privacy features.",
+    date: "2025-02-15",
+  },
+  {
+    author: "Private Viewer",
+    rating: 5,
+    content:
+      "HD quality streams with no buffering. Discrete billing as promised.",
+    date: "2025-03-10",
+  },
+];
+---
+
+<Layout metadata={metadata}>
+  <SeoMetadata
+    page="home"
+    customTitle={metadata.title}
+    customDescription={metadata.description}
+    customKeywords={metadata.keywords}
+    image={{
+      src: metadata.image.src,
+      alt: metadata.image.alt,
+    }}
+    cta="Get Private Access"
+    urgency="Discrete Billing & Private Viewing"
+    rating={4.9}
+    specialOffer="Premium Adult Package Available"
+  />
+
+  <SchemaOrg
+    type="product"
+    title={metadata.title}
+    description={metadata.description}
+    image={metadata.image.src}
+    canonicalURL={metadata.canonical}
+    price={14.95}
+    currency="USD"
+  />
+
+  <ReviewSchema
+    productName="Adult IPTV Subscription"
+    reviews={reviews}
+    aggregateRating={{
+      ratingValue: 4.8,
+      reviewCount: 850,
+    }}
+  />
+
+  <!-- Schema.org markup for Adult Content -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Adult IPTV Subscription",
+      "description": "Premium adult IPTV channels and content with private viewing and discrete billing",
+      "brand": {
+        "@type": "Brand",
+        "name": "IPTV Smarters Pro"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "14.95",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "850"
+      }
+    }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is billing discrete for adult IPTV subscriptions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all transactions for adult content packages are processed with complete discretion. Your bank statement will show a generic company name with no reference to adult content."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How private is the adult content viewing experience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our adult content section features PIN protection, private viewing mode, and leaves no viewing history in your general account. We prioritize your privacy and discretion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What adult content is available through IPTV Smarters Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our adult package includes premium adult channels from around the world, VOD content, and specialized categories. All content is streamed in HD quality with minimal buffering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I access adult content on all my devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, adult content is available across all supported devices including Smart TVs, smartphones, tablets, and streaming devices with appropriate PIN protection on each device."
+          }
+        }
+      ]
+    }
+  </script>
+
+  <!-- Hero Widget -->
+  <Hero
+    tagline="Premium Adult Content"
+    title="Discrete & Private Adult IPTV Streaming"
+    subtitle="Access premium adult entertainment channels and content with complete privacy. Enjoy high-definition streams, extensive content library, and discrete billing with our specialized adult IPTV package."
+    actions={[
+      { variant: "primary", text: "Subscribe Now", href: "#pricing" },
+      { text: "Learn More", href: "#features" },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "Adult IPTV Streaming",
+    }}
+  />
+  <!-- Pricing Widget -->
+
+  <Prices
+    id="pricing"
+    title="IPTV Smarters Pro Packages"
+    subtitle="Select the perfect subscription plan and start streaming today - 5000+ satisfied customers this week!"
+    prices={[
+      {
+        title: "Monthly",
+        subtitle: "Perfect for trying our service",
+        price: paymentLinks.monthPrice,
+        period: "per month",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Get Started Now →",
+          href: paymentLinks.monthly,
+        },
+      },
+      {
+        title: "12 Months",
+        subtitle: "Best value - SAVE 74%",
+        price: paymentLinks.oneYearPrice,
+        period: "12 months (only $4.99/mo)",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Best Value - Get Now →",
+          href: paymentLinks.annual,
+        },
+        hasRibbon: true,
+        // ribbonTitle: 'popular',
+      },
+      {
+        title: "6 Months",
+        subtitle: "Most popular choice - SAVE 65%",
+        price: paymentLinks.sixMonthsPrice,
+        period: "6 months (only $6.66/mo)",
+        items: [
+          {
+            description: "25.000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Most Popular - Get Now →",
+          href: paymentLinks.sixMonths,
+        },
+      },
+    ]}
+  />
+
+  <!-- Features2 Widget -->
+  <Features2
+    id="features"
+    title="Premium Adult IPTV Features"
+    subtitle="Discover our specialized adult content offerings with privacy at the forefront"
+    columns={3}
+    items={[
+      {
+        title: "Extensive Adult Channels",
+        description:
+          "Access 1000+ adult channels from around the world, featuring premium content providers and exclusive studios.",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "Adult Video on Demand",
+        description:
+          "Massive library of on-demand adult content, regularly updated with the latest releases.",
+        icon: "tabler:movie",
+      },
+      {
+        title: "Discrete Billing",
+        description:
+          "Complete privacy in billing with generic company name appearing on all statements.",
+        icon: "tabler:credit-card",
+      },
+      {
+        title: "PIN Protection",
+        description:
+          "Secure your adult content with PIN protection to prevent unauthorized access.",
+        icon: "tabler:lock",
+      },
+      {
+        title: "HD & 4K Quality",
+        description:
+          "Crystal clear streaming quality with support for HD and 4K adult content.",
+        icon: "tabler:brightness",
+      },
+      {
+        title: "Private Viewing Mode",
+        description:
+          "Enhanced privacy features that leave no history in your main account or device.",
+        icon: "tabler:eye-off",
+      },
+      {
+        title: "Category Filtering",
+        description:
+          "Easily browse content by categories, tags, studios, or performers to find exactly what you want.",
+        icon: "tabler:filter",
+      },
+      {
+        title: "Multi-Device Support",
+        description:
+          "Access your adult content subscription across all your devices with synchronized preferences.",
+        icon: "tabler:devices",
+      },
+      {
+        title: "24/7 Discrete Support",
+        description:
+          "Specialized customer support for adult content subscribers with complete privacy.",
+        icon: "tabler:headset",
+      },
+    ]}
+  />
+
+  <!-- Content Widget -->
+  <Content
+    isReversed
+    items={[
+      {
+        title: "Complete Privacy",
+        description:
+          "Our adult packages prioritize your privacy with discrete billing and private viewing features.",
+        icon: "tabler:shield",
+      },
+      {
+        title: "Premium Studios",
+        description:
+          "Access content from the world's leading adult studios and premium providers.",
+        icon: "tabler:star",
+      },
+      {
+        title: "Regular Updates",
+        description:
+          "New adult content added weekly to ensure fresh entertainment options.",
+        icon: "tabler:refresh",
+      },
+      {
+        title: "Buffer-Free Streaming",
+        description:
+          "Our high-performance servers ensure smooth playback without interruptions.",
+        icon: "tabler:player-play",
+      },
+    ]}
+    image={{
+      src: "~/assets/images/cmp/banner.webp",
+      alt: "Adult IPTV Features",
+    }}
+  >
+    <Fragment slot="content">
+      <h3
+        class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2"
+      >
+        Premium Adult Entertainment
+      </h3>
+    </Fragment>
+  </Content>
+
+  <!-- FAQs Widget -->
+  <FAQs
+    title="Frequently Asked Questions"
+    subtitle="Find answers to common questions about our adult content IPTV packages"
+    highlight="FAQs"
+    items={[
+      {
+        question: "How discrete is the billing for adult packages?",
+        answer:
+          "Our billing system ensures complete discretion. Charges appear under a generic company name with no reference to adult content or IPTV services. Your privacy is our priority.",
+      },
+      {
+        question: "What kind of adult content is available?",
+        answer:
+          "Our adult package includes live channels from major adult networks worldwide, on-demand movies and scenes from premium studios, and specialized content across all categories.",
+      },
+      {
+        question: "How do I access adult content on my devices?",
+        answer:
+          "Adult content is accessible through a PIN-protected section within your IPTV Smarters Pro app. This works across all supported devices including Smart TVs, smartphones, tablets, and streaming devices.",
+      },
+      {
+        question: "Is my viewing history private?",
+        answer:
+          "Yes, our adult content section features a private viewing mode that leaves no history in your main account. Your viewing habits remain completely confidential.",
+      },
+      {
+        question: "Can I get a trial of the adult package?",
+        answer:
+          "We offer a 24-hour trial of our adult package to verify quality and content selection. Contact our customer support for discrete trial access.",
+      },
+      {
+        question: "How often is new content added?",
+        answer:
+          "Our adult VOD library is updated weekly with new releases, and channel lineups are continuously monitored and improved to ensure fresh content.",
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget -->
+  <CallToAction
+    actions={[
+      {
+        variant: "primary",
+        text: "Subscribe Today",
+        href: "/pricing",
+      },
+    ]}
+    title="Premium Adult Entertainment Awaits"
+    subtitle="Get access to our extensive adult content library with our discrete subscription packages"
+  />
+</Layout>

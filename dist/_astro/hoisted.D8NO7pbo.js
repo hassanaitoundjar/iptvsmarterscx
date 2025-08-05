@@ -1,0 +1,1 @@
+import"./hoisted.DG2rLkhZ.js";const n=document.querySelectorAll(".whatsapp-button");n.forEach(e=>{e.addEventListener("click",function(i){const t=this.querySelector(".ripple");t instanceof HTMLElement&&(t.style.animation="none",requestAnimationFrame(()=>{t.style.animation=""}))})});

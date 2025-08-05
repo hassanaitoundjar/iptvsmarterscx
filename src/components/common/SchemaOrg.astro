@@ -1,0 +1,94 @@
+---
+interface Props {
+  type?: string;
+  title: string;
+  description: string;
+  image?: string;
+  publishedDate?: Date;
+  updatedDate?: Date;
+  canonicalURL?: string | URL;
+  price?: number;
+  currency?: string;
+  applicationCategory?: string;
+  operatingSystem?: string;
+}
+
+const {
+  type = "website",
+  title,
+  description,
+  image,
+  publishedDate,
+  updatedDate,
+  canonicalURL,
+  price,
+  currency,
+  applicationCategory,
+  operatingSystem,
+} = Astro.props;
+
+const getSchemaType = (type: string) => {
+  switch (type) {
+    case "product":
+      return "Product";
+    case "softwareApplication":
+      return "SoftwareApplication";
+    default:
+      return "WebPage";
+  }
+};
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": getSchemaType(type),
+  name: title,
+  description: description,
+  ...(image && { image }),
+  ...(canonicalURL && { url: canonicalURL }),
+  ...(publishedDate && { datePublished: publishedDate }),
+  ...(updatedDate && { dateModified: updatedDate }),
+  ...(type === "product" &&
+    price &&
+    currency && {
+      offers: {
+        "@type": "Offer",
+        price: price,
+        priceCurrency: currency,
+        availability: "https://schema.org/InStock",
+        priceValidUntil: new Date(
+          new Date().setFullYear(new Date().getFullYear() + 1)
+        )
+          .toISOString()
+          .split("T")[0],
+      },
+    }),
+  ...(type === "softwareApplication" && {
+    applicationCategory: applicationCategory || "EntertainmentApplication",
+    operatingSystem: operatingSystem || "Android, iOS, Windows, macOS",
+    offers:
+      price !== undefined && currency
+        ? {
+            "@type": "Offer",
+            price: price,
+            priceCurrency: currency,
+            availability: "https://schema.org/InStock",
+            priceValidUntil: new Date(
+              new Date().setFullYear(new Date().getFullYear() + 1)
+            )
+              .toISOString()
+              .split("T")[0],
+          }
+        : undefined,
+  }),
+  publisher: {
+    "@type": "Organization",
+    name: "IPTV Smarters Pro",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://iptvsmartproviders.com/logo.png",
+    },
+  },
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

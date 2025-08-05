@@ -1,0 +1,43 @@
+---
+interface Props {
+  name: string;
+  description: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+  duration?: string; // Format: "PT1H2M3S" for 1 hour, 2 minutes, 3 seconds
+  contentUrl?: string;
+  embedUrl?: string;
+}
+
+const {
+  name,
+  description,
+  thumbnailUrl,
+  uploadDate,
+  duration,
+  contentUrl,
+  embedUrl,
+} = Astro.props;
+
+const videoSchema = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name,
+  description,
+  thumbnailUrl,
+  uploadDate,
+  ...(duration && { duration }),
+  ...(contentUrl && { contentUrl }),
+  ...(embedUrl && { embedUrl }),
+  publisher: {
+    "@type": "Organization",
+    name: "IPTV Smarters Pro",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://iptvsmartproviders.com/logo.png",
+    },
+  },
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(videoSchema)} />

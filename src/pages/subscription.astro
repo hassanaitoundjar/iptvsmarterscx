@@ -1,0 +1,331 @@
+---
+import Layout from "~/layouts/PageLayout.astro";
+import Hero from "~/components/widgets/Hero.astro";
+import Features3 from "~/components/widgets/Features3.astro";
+import ComparisonTable from "~/components/widgets/ComparisonTable.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import Prices from "~/components/widgets/Pricing.astro";
+import PaymentPopup from "~/components/widgets/PaymentPopup.astro";
+import { paymentLinks } from "~/config/pricing";
+
+const metadata = {
+  title:
+    "IPTV Smarters Pro Subscription Comparison | Best IPTV Service & Plans 2025",
+  description:
+    "Compare IPTV Smarters Pro subscription plans. Find the best IPTV service package with Smart IPTV integration and IPTV Box support. Premium channels, VOD content, and exclusive features from the top IPTV providers.",
+  canonical: "https://iptvsmartproviders.com/subscription",
+  openGraph: {
+    title:
+      "IPTV Smarters Pro Subscription Comparison | Best IPTV Service & Plans 2025",
+    description:
+      "Compare IPTV Smarters Pro subscription plans. Find the best IPTV service package with Smart IPTV integration and IPTV Box support.",
+    type: "website",
+  },
+  keywords: [
+    "IPTV Smarters Pro",
+    "iptv smarters",
+    "best iptv",
+    "iptv adult",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv adult movies",
+    "iptv adult shows",
+    "iptv adult channels",
+    "iptv adult packages",
+    "iptv adult subscription",
+    "iptv adult streaming",
+    "iptv adult tv",
+    "iptv adult vod",
+    "iptv subscription",
+    "iptv subscription plans",
+    "iptv service",
+    "iptv providers",
+    "iptv box subscription",
+    "smart iptv subscription",
+    "premium iptv plans",
+    "iptv packages comparison",
+    "iptv subscription service",
+  ],
+  alternates: {
+    canonical: "https://iptvsmartproviders.com/subscription",
+  },
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "IPTV Smarters Pro Subscription Plans",
+      "description": "Premium IPTV subscription plans with 15,000+ channels",
+      "offers": {
+        "@type": "AggregateOffer",
+        "offerCount": "3",
+        "lowPrice": "9.99",
+        "highPrice": "99.99",
+        "priceCurrency": "USD"
+      }
+    }
+  </script>
+  
+  <!-- Payment Popup -->
+  <PaymentPopup />
+
+  <!-- Hero Widget -->
+  <Hero
+    title="Compare IPTV Smarters Pro Subscription Plans"
+    subtitle="Find the perfect IPTV subscription package with 25,000+ channels and 99.9% uptime guarantee"
+    image={{
+      src: "~/assets/images/comparison.webp",
+      alt: "IPTV Smarters Pro Subscription Comparison",
+    }}
+  />
+
+  <!-- Comparison Table -->
+  <Prices
+    id="pricing"
+    prices={[
+      {
+        title: "Monthly",
+        subtitle: "Perfect for trying our service",
+        price: paymentLinks.monthPrice,
+        period: "per month",
+        items: [
+          {
+            description: "15,000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Get Started Now →",
+          href: paymentLinks.monthly,
+        },
+      },
+      {
+        title: "12 Months",
+        subtitle: "Best value - SAVE 74%",
+        price: paymentLinks.oneYearPrice,
+        period: "12 months (only $4.99/mo)",
+        items: [
+          {
+            description: "15,000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          href: paymentLinks.annual,
+        },
+        hasRibbon: true,
+        // ribbonTitle: 'popular',
+      },
+      {
+        title: "6 Months",
+        subtitle: "Most popular choice - SAVE 65%",
+        price: paymentLinks.sixMonthsPrice,
+        period: "6 months (only $6.66/mo)",
+        items: [
+          {
+            description: "15,000+ Live TV Channels",
+          },
+          {
+            description: "Adult Tv",
+          },
+          {
+            description: "Premium Live TV Channels",
+          },
+          {
+            description: "119,000+ Movies & TV Shows",
+          },
+          {
+            description: "TV Guide (EPG)",
+          },
+          {
+            description: "Movies & TV Shows",
+          },
+          {
+            description: "Support All Devices",
+          },
+          {
+            description: "99.9% Uptime",
+          },
+          {
+            description: "24/7 Customer Support",
+          },
+        ],
+        callToAction: {
+          target: "_blank",
+          text: "Subscribe Now",
+          href: paymentLinks.sixMonths,
+        },
+      },
+    ]}
+  />
+
+  <!-- Features Widget -->
+  <Features3
+    title="Why Choose Our IPTV Subscription?"
+    subtitle="Premium features included in all IPTV Smarters Pro plans"
+    columns={3}
+    items={[
+      {
+        title: "25,000+ Live Channels",
+        description: "Access premium channels from around the world",
+        icon: "tabler:device-tv",
+      },
+      {
+        title: "VOD Library",
+        description: "56,000+ movies and TV shows on demand",
+        icon: "tabler:movie",
+      },
+      {
+        title: "Multi-Device Support",
+        description: "Watch on Smart TV, mobile, tablet, and more",
+        icon: "tabler:devices",
+      },
+      {
+        title: "HD & 4K Quality",
+        description: "Crystal clear streaming quality",
+        icon: "tabler:brightness",
+      },
+      {
+        title: "24/7 Support",
+        description: "Expert assistance whenever you need it",
+        icon: "tabler:headset",
+      },
+      {
+        title: "Regular Updates",
+        description: "New channels and content added regularly",
+        icon: "tabler:refresh",
+      },
+    ]}
+  />
+
+  <!-- Social Proof Section -->
+  <div class="py-12 bg-gray-50 dark:bg-slate-800">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-bold mb-4">Trusted by Thousands of Viewers</h2>
+        <div class="flex justify-center items-center space-x-1 mb-6">
+          <span class="text-yellow-500">★★★★★</span>
+          <span class="font-medium">4.9/5 from 1,250+ reviews</span>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">
+            "Best IPTV service I've ever used. No buffering and amazing channel
+            selection!"
+          </p>
+          <p class="font-bold">- Michael T.</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">
+            "The 12-month plan is incredible value. My whole family loves it."
+          </p>
+          <p class="font-bold">- Sarah K.</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
+          <p class="italic mb-4">
+            "Customer support is fantastic. Any issues are resolved
+            immediately."
+          </p>
+          <p class="font-bold">- David M.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Urgency Banner -->
+  <div class="py-8 bg-blue-600 text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-2xl font-bold mb-2">🔥 Limited Time Offer 🔥</h3>
+      <p class="text-xl mb-4">
+        Get 10% extra channels when you subscribe today!
+      </p>
+      <div class="flex justify-center space-x-4">
+        <div class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold">
+          Hours
+        </div>
+        <div class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold">
+          Minutes
+        </div>
+        <div class="bg-white text-blue-600 px-4 py-2 rounded-lg font-bold">
+          Seconds
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Call to Action -->
+  <CallToAction
+    title="Ready to Start Streaming?"
+    subtitle="Join 500+ new subscribers this week and get instant access to 25,000+ channels"
+    actions={[
+      {
+        variant: "primary",
+        text: "Get Started Now",
+        href: "#pricing",
+      },
+      {
+        variant: "secondary",
+        text: "Learn More",
+        href: "/about",
+      },
+    ]}
+  />
+</Layout>

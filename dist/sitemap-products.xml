@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  
+  <url>
+    <loc>https://iptvsmartproviders.com/pricing</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/pricing-plans.jpg</image:loc>
+      <image:title>IPTV Subscription Plans &amp; Pricing</image:title>
+      <image:caption>Affordable IPTV subscription plans with 15,000+ channels, VOD content, and premium sports packages.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/download</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/app-download.jpg</image:loc>
+      <image:title>Download IPTV Smarters Pro App</image:title>
+      <image:caption>Download the IPTV Smarters Pro app for Android, iOS, Fire TV, Smart TV and other devices.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/services</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/iptv-services.jpg</image:loc>
+      <image:title>Premium IPTV Services &amp; Features</image:title>
+      <image:caption>Explore our premium IPTV services including live TV, VOD, series, EPG, catch-up, and multi-device support.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/reseller</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/reseller-program.jpg</image:loc>
+      <image:title>IPTV Reseller Program</image:title>
+      <image:caption>Join our IPTV reseller program with competitive pricing, white-label options, and dedicated support.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/adult-content</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/adult-content.jpg</image:loc>
+      <image:title>Adult IPTV Content with Parental Controls</image:title>
+      <image:caption>Premium adult IPTV content with secure access and comprehensive parental control features.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/sports</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/sports-packages.jpg</image:loc>
+      <image:title>Sports IPTV Packages &amp; PPV Events</image:title>
+      <image:caption>Premium sports IPTV packages with live events, PPV access, and international sports coverage.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/support</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    
+    <image:image>
+      <image:loc>https://iptvsmartproviders.com/images/customer-support.jpg</image:loc>
+      <image:title>IPTV Customer Support &amp; Troubleshooting</image:title>
+      <image:caption>24/7 customer support, troubleshooting guides, and technical assistance for IPTV services.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/pricing/monthly-subscription</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/pricing/quarterly-subscription</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/pricing/annual-subscription</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/download/android</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/download/ios</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    
+  </url>
+  <url>
+    <loc>https://iptvsmartproviders.com/download/firetv</loc>
+    <lastmod>2025-08-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    
+  </url>
+</urlset>

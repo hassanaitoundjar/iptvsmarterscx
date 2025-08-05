@@ -1,0 +1,149 @@
+---
+import { generateMetaTags } from '~/config/seo.config';
+import type { PageConfigKey } from '~/config/seo.config';
+
+interface ImageObject {
+  src: string;
+  alt?: string;
+  url?: string;
+}
+
+interface Props {
+  page: PageConfigKey;
+  title?: string;
+  description?: string;
+  image?: string | ImageObject;
+  canonicalURL?: URL | null;
+  type?: string;
+  publishDate?: Date;
+  author?: string;
+  keywords?: string[];
+  customTitle?: string;
+  customDescription?: string;
+  customKeywords?: string[];
+  cta?: string;
+  urgency?: string;
+  rating?: number;
+  specialOffer?: string;
+  appendCta?: boolean;
+}
+
+const {
+  page,
+  title,
+  description,
+  image,
+  canonicalURL,
+  type = 'website',
+  publishDate,
+  author = 'IPTV Smarters Pro',
+  keywords = [],
+  customTitle,
+  customDescription,
+  customKeywords,
+  cta = "Try Now",
+  urgency = "",
+  rating = 4.8,
+  specialOffer = "",
+  appendCta = false,
+} = Astro.props;
+
+const siteUrl = 'https://iptvsmartproviders.com';
+const imageUrl = typeof image === 'string' ? image : image?.src ?? `${siteUrl}/default-og.png`;
+const canonicalUrl = canonicalURL?.toString() ?? `${siteUrl}${Astro.url.pathname}`;
+
+const metaTags = generateMetaTags(page);
+let titleValue = title || customTitle || metaTags.title;
+let descriptionValue = description || customDescription || metaTags.description;
+
+// Optimize title with ratings if applicable
+if (rating && page === 'home') {
+  titleValue = `⭐ ${rating}/5 IPTV Smarters Pro - 15,000+ Premium Channels | ${cta}`;
+} else if (specialOffer) {
+  titleValue = `${titleValue} | ${specialOffer}`;
+}
+
+// Ensure description is not too long (aim for 155-160 chars max for safe display)
+const maxDescLength = 155;
+
+// Only append CTA if explicitly requested and if there's room
+if (appendCta && urgency) {
+  // Truncate base description to leave room for urgency and CTA
+  const baseDescLength = Math.max(maxDescLength - (urgency.length + cta.length + 10), 100);
+  const truncatedDesc = descriptionValue.length > baseDescLength 
+    ? descriptionValue.substring(0, baseDescLength).trim() + '...'
+    : descriptionValue;
+  
+  descriptionValue = `${urgency} ${truncatedDesc} ${cta} today!`;
+} else if (appendCta) {
+  // Truncate base description to leave room for CTA
+  const baseDescLength = Math.max(maxDescLength - (cta.length + 25), 120);
+  const truncatedDesc = descriptionValue.length > baseDescLength 
+    ? descriptionValue.substring(0, baseDescLength).trim() + '...'
+    : descriptionValue;
+  
+  descriptionValue = `${truncatedDesc} ${cta} now!`;
+}
+
+// Ensure final description is not too long
+if (descriptionValue.length > maxDescLength) {
+  descriptionValue = descriptionValue.substring(0, maxDescLength).trim() + '...';
+}
+
+const keywordsValue = keywords ? keywords.join(', ') : customKeywords ? customKeywords.join(', ') : metaTags.keywords;
+
+---
+
+<!-- Primary Meta Tags -->
+<title>{titleValue}</title>
+<meta name="title" content={titleValue} />
+<meta name="description" content={descriptionValue} />
+<meta name="keywords" content={keywordsValue} />
+<meta name="author" content={author} />
+{publishDate && <meta name="date" content={publishDate.toISOString()} />}
+
+<!-- Language and Location -->
+<meta name="language" content="en" />
+<link rel="alternate" href={canonicalUrl} hreflang="x-default" />
+<link rel="alternate" href={canonicalUrl} hreflang="en" />
+
+<!-- Canonical URL -->
+<link rel="canonical" href={canonicalUrl} />
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="IPTV Smarters Pro" />
+<meta property="og:type" content={type} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:title" content={titleValue} />
+<meta property="og:description" content={descriptionValue} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+{publishDate && <meta property="og:article:published_time" content={publishDate.toISOString()} />}
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@iptvsmarters" />
+<meta name="twitter:creator" content="@iptvsmarters" />
+<meta name="twitter:title" content={titleValue} />
+<meta name="twitter:description" content={descriptionValue} />
+<meta name="twitter:image" content={imageUrl} />
+
+<!-- Mobile Specific -->
+<meta name="format-detection" content="telephone=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+<!-- Additional SEO -->
+<meta name="robots" content="index, follow" />
+<meta name="googlebot" content="index, follow" />
+<meta name="rating" content="general" />
+<meta name="revisit-after" content="7 days" />
+<meta name="distribution" content="global" />
+
+<!-- Rich snippet hints -->
+<meta name="thumbnail" content={imageUrl} />
+<meta name="twitter:label1" content="Price" />
+<meta name="twitter:data1" content="From $18.95/month" />
+<meta name="twitter:label2" content="Channels" />
+<meta name="twitter:data2" content="15,000+" />
